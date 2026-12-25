@@ -1,0 +1,2502 @@
+[
+ {
+  "file_name": "000000237984.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000237984.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8149/7548413500_b8588a27ed_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a old green bench with a green chair beside it"
+ },
+ {
+  "file_name": "000000488075.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000488075.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/51/191172165_878b04a394_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "living room area with pass bar leading to kitchen in residence."
+ },
+ {
+  "file_name": "000000377239.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000377239.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6013/5931259728_14d4a85ccf_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a dark skinned woman posses beneath an umbrella."
+ },
+ {
+  "file_name": "000000446651.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000446651.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8318/8000471504_6726c52ae2_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 426,
+  "split": "dev",
+  "caption": "a man an a girl riding a motorcycle on a city street."
+ },
+ {
+  "file_name": "000000252216.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000252216.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3164/2542889384_7d9e8ce9ae_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 458,
+  "split": "dev",
+  "caption": "a white horse and a white llama in a grassy field."
+ },
+ {
+  "file_name": "000000389316.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000389316.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8383/8539529362_8afccda230_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 361,
+  "split": "dev",
+  "caption": "two elephants are standing inside of an enclosure"
+ },
+ {
+  "file_name": "000000187249.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000187249.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/30/35239071_15bde94e10_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a television set is on next to a bottle of water."
+ },
+ {
+  "file_name": "000000537672.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000537672.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2655/4165026532_5b4fcafe59_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 427,
+  "height": 640,
+  "split": "dev",
+  "caption": "a black refridgerator has several things hanging on it."
+ },
+ {
+  "file_name": "000000158744.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000158744.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5021/5574826152_40a08b14b9_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 424,
+  "split": "dev",
+  "caption": "a split photo of a person standing on a street corner"
+ },
+ {
+  "file_name": "000000274687.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000274687.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3602/4075988767_c3b2313002_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a black bicycle and a brown bed and a chair"
+ },
+ {
+  "file_name": "000000186422.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000186422.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3523/3976430294_7664ccce39_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a grizzly bear exiting the water on a rocky shore."
+ },
+ {
+  "file_name": "000000492992.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000492992.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5088/5238736491_4d4d5bc00e_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 427,
+  "height": 640,
+  "split": "dev",
+  "caption": "a brown bull and a white bird and a hill"
+ },
+ {
+  "file_name": "000000189806.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000189806.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/83/217730183_8f58409e7c_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 500,
+  "height": 400,
+  "split": "dev",
+  "caption": "a cat and a dog playing on the floor near shoes."
+ },
+ {
+  "file_name": "000000560279.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000560279.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8238/8370118697_3fc6f4a5a9_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 612,
+  "height": 612,
+  "split": "dev",
+  "caption": "white toilet in a small tiled room rainbows on toilet"
+ },
+ {
+  "file_name": "000000453584.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000453584.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8042/8038326164_4d6db31f9e_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a very cute small red bench by some tall stools."
+ },
+ {
+  "file_name": "000000404249.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000404249.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5094/5541310422_67a848f2a9_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 427,
+  "height": 640,
+  "split": "dev",
+  "caption": "a small boy rides a skateboard down the walkway."
+ },
+ {
+  "file_name": "000000487583.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000487583.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2471/3895101658_e5b732690a_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 426,
+  "height": 640,
+  "split": "dev",
+  "caption": "there is a small black table next to a white toilet"
+ },
+ {
+  "file_name": "000000462904.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000462904.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1436/1428416853_ce548f1fb5_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a large horse standing inside of a wooden pen."
+ },
+ {
+  "file_name": "000000192871.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000192871.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3115/3164630720_5de3a5f1da_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a close up of oranges and apples in a bowl."
+ },
+ {
+  "file_name": "000000318908.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000318908.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3452/3277828677_9145bc2cee_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 500,
+  "height": 333,
+  "split": "dev",
+  "caption": "a white dog sitting on red table next to metal object."
+ },
+ {
+  "file_name": "000000183675.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000183675.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3101/5836249800_9e8f07b294_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 412,
+  "split": "dev",
+  "caption": "a man wearing cowboy gear is sitting on a horse."
+ },
+ {
+  "file_name": "000000177213.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000177213.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5043/5359270253_832caea653_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 359,
+  "split": "dev",
+  "caption": "small pizza sits on a plate on a restaurant table."
+ },
+ {
+  "file_name": "000000206579.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000206579.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8358/8312666553_7daca34b85_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a man blowing out candles on a birthday cake."
+ },
+ {
+  "file_name": "000000380203.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000380203.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4121/4894742604_c45710ab18_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 429,
+  "height": 640,
+  "split": "dev",
+  "caption": "the white horse is standing beside tall plants."
+ },
+ {
+  "file_name": "000000570834.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000570834.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2843/9494785038_b71553cac6_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a train conductor standing next to a group of bikes."
+ },
+ {
+  "file_name": "000000190140.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000190140.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6118/6216901971_786976ff66_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 428,
+  "split": "dev",
+  "caption": "a man in a hat and glasses is sitting on a boat with a dog."
+ },
+ {
+  "file_name": "000000320696.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000320696.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5075/5896700879_9765d74a6f_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a guy in a wet suite riding a surfboard on a wave."
+ },
+ {
+  "file_name": "000000167572.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000167572.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5181/5640302114_8a36987a52_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 425,
+  "split": "dev",
+  "caption": "a plate that has a sandwich, some chips, and a salad on it."
+ },
+ {
+  "file_name": "000000144333.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000144333.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4134/4782858440_3885462451_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 426,
+  "height": 640,
+  "split": "dev",
+  "caption": "a woman sitting on a bike with a cellphone."
+ },
+ {
+  "file_name": "000000061108.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000061108.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2555/4084750170_96bac0844a_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a dog sitting in a basket mounted on the front of a blue bike."
+ },
+ {
+  "file_name": "000000182805.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000182805.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6218/6309322560_cf4708d8dc_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 360,
+  "split": "dev",
+  "caption": "a woman is playing with her dogs under an umbrella."
+ },
+ {
+  "file_name": "000000415748.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000415748.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6235/6337941606_9b06403fa6_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 426,
+  "height": 640,
+  "split": "dev",
+  "caption": "a man in colorful clothing riding a painted elephant."
+ },
+ {
+  "file_name": "000000350388.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000350388.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8416/8699697541_36c9b942a7_z.jpg",
+  "license": "Attribution License",
+  "width": 480,
+  "height": 640,
+  "split": "dev",
+  "caption": "there is a white bowl which has soup an broccoli in it."
+ },
+ {
+  "file_name": "000000476787.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000476787.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2579/3855484970_35751b7bde_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "the pizza is ready to go into the oven."
+ },
+ {
+  "file_name": "000000265816.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000265816.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7288/8763417766_4d635fb8e7_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 406,
+  "split": "dev",
+  "caption": "a white horse pulling a carriage with a man on it."
+ },
+ {
+  "file_name": "000000173008.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000173008.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1162/1157171906_e210cf9a4e_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a man eating a banana at a kitchen counter."
+ },
+ {
+  "file_name": "000000074256.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000074256.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/206/453880431_bfd1082e3f_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "two women standing next to each other in a train station."
+ },
+ {
+  "file_name": "000000242724.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000242724.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4143/4896774340_c905caa130_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "two women ride horses in the water at the beach."
+ },
+ {
+  "file_name": "000000077396.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000077396.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1323/1048701609_96957c2f0c_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "one cat lying on the floor, and another with its front paws up on a stool"
+ },
+ {
+  "file_name": "000000489611.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000489611.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1046/533580528_b2c40d0529_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 622,
+  "split": "dev",
+  "caption": "a young boy holding nintendo wii game controllers."
+ },
+ {
+  "file_name": "000000331280.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000331280.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2335/2441639118_e2e980b723_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 500,
+  "height": 366,
+  "split": "dev",
+  "caption": "a couple of women and one man kneeling down before two horses."
+ },
+ {
+  "file_name": "000000269632.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000269632.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7287/9106564326_f1af288935_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a yellow bus that says 103 roja on the front"
+ },
+ {
+  "file_name": "000000547886.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000547886.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7219/7361352368_f4c3582554_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a group of people are riding horses on a beach."
+ },
+ {
+  "file_name": "000000267670.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000267670.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6022/5908717702_92df689eee_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 450,
+  "height": 600,
+  "split": "dev",
+  "caption": "a bathroom sink with a large walk in shower."
+ },
+ {
+  "file_name": "000000455555.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000455555.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2796/4251948798_84df907b8d_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 550,
+  "split": "dev",
+  "caption": "a black and white picture of a little boy and girl"
+ },
+ {
+  "file_name": "000000414795.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000414795.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/69/221842206_28bfc63fc8_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "some people watching a large group of elephants walking into the world"
+ },
+ {
+  "file_name": "000000482719.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000482719.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4149/4968174858_89c0227671_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a clear glass bowl with bananas and plums in it."
+ },
+ {
+  "file_name": "000000319721.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000319721.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7316/9291897001_d08e0a166d_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 480,
+  "height": 640,
+  "split": "dev",
+  "caption": "a woman hold a brown horse while a woman watches."
+ },
+ {
+  "file_name": "000000236784.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000236784.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2380/2222474135_825753ebbd_z.jpg",
+  "license": "Attribution License",
+  "width": 500,
+  "height": 400,
+  "split": "dev",
+  "caption": "two dogs are lying on the brown couch."
+ },
+ {
+  "file_name": "000000119828.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000119828.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2646/4171324648_411cccdac6_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "dev",
+  "caption": "a black cat on a wooden table in front of a laptop."
+ },
+ {
+  "file_name": "000000227482.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000227482.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/72/178187672_ce136f99ab_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a male in a gray shirt grass and a white frisbee"
+ },
+ {
+  "file_name": "000000512657.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000512657.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2294/2056159572_065c478e48_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a couple of people playing a game with remote controllers."
+ },
+ {
+  "file_name": "000000281929.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000281929.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4062/4612141283_5e7a4e23d4_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 504,
+  "split": "dev",
+  "caption": "a man standing outside a building holding a bicycle."
+ },
+ {
+  "file_name": "000000379800.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000379800.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6002/5961981073_80aa5344c2_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 493,
+  "split": "dev",
+  "caption": "small train like structure riding down a train way."
+ },
+ {
+  "file_name": "000000574297.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000574297.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8256/8699418944_2e57144c22_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "the jockey is riding a horse on the beaten path."
+ },
+ {
+  "file_name": "000000357459.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000357459.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2287/1950330325_e61072aa97_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "small dog waiting for green frisbee to be thrown."
+ },
+ {
+  "file_name": "000000198641.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000198641.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4062/4346863707_0e5e93cea4_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 479,
+  "split": "dev",
+  "caption": "a cat is watching the clouds on the monitor."
+ },
+ {
+  "file_name": "000000146457.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000146457.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3563/3378875139_c2c7f131d2_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "two little girls in the kitchen making  cheese pizzas."
+ },
+ {
+  "file_name": "000000084362.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000084362.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3529/3286653136_27cd84dfd8_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a young boy walking through a living room towards  a cat."
+ },
+ {
+  "file_name": "000000025986.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000025986.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7318/9563604417_08503a1e8c_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a bowl filled with salad and plates of food."
+ },
+ {
+  "file_name": "000000454798.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000454798.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8108/8653189194_05e2d93b19_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 425,
+  "split": "dev",
+  "caption": "a young boy rides a horse up a small ramp."
+ },
+ {
+  "file_name": "000000284991.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000284991.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4039/4511666450_5c836452b1_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 428,
+  "split": "dev",
+  "caption": "a man is drinking water from a red bottle."
+ },
+ {
+  "file_name": "000000414510.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000414510.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6011/5883783041_745340195b_z.jpg",
+  "license": "Attribution License",
+  "width": 480,
+  "height": 640,
+  "split": "dev",
+  "caption": "a man is talking on his phone next to a fallen bicycle."
+ },
+ {
+  "file_name": "000000491366.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000491366.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3031/2548567657_4f81a39e0f_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "dev",
+  "caption": "two men using nintendo wii remotes to play a game"
+ },
+ {
+  "file_name": "000000491497.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000491497.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2076/2227048481_0ed8653652_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 375,
+  "height": 500,
+  "split": "dev",
+  "caption": "a white chair, books and shelves and a tv on in this room."
+ },
+ {
+  "file_name": "000000492362.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000492362.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7383/9825580104_5ffd1e274c_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 427,
+  "height": 640,
+  "split": "dev",
+  "caption": "a young man riding a skateboard with red wheels."
+ },
+ {
+  "file_name": "000000578792.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000578792.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8529/8636983627_f01c940e62_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a person is leaning low on their motorcycle on the tracks."
+ },
+ {
+  "file_name": "000000515579.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000515579.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3199/2865434771_dca1c5e149_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 500,
+  "height": 332,
+  "split": "dev",
+  "caption": "a man throwing a ball in a black and white photo."
+ },
+ {
+  "file_name": "000000304560.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000304560.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7182/6837524432_e0b7846d9a_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 425,
+  "split": "dev",
+  "caption": "a black ct with green eyes sitting in the sun."
+ },
+ {
+  "file_name": "000000021903.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000021903.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8088/8456686192_fccee8c5bb_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a man reaching out to an elephants trunk near a gate."
+ },
+ {
+  "file_name": "000000449661.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000449661.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/34/88605082_e311cd5880_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 169,
+  "split": "dev",
+  "caption": "person laying in a hospital bed with lots of equipment."
+ },
+ {
+  "file_name": "000000173799.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000173799.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7236/7165187259_41540a2d3a_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 524,
+  "split": "dev",
+  "caption": "some guys with big sticks in a field with some elephants."
+ },
+ {
+  "file_name": "000000248284.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000248284.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7305/8718260325_0ea4d34d5f_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 427,
+  "height": 640,
+  "split": "dev",
+  "caption": "a man and woman who are standing in the snow."
+ },
+ {
+  "file_name": "000000396903.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000396903.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8022/7606135916_b63f6edaca_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a red fighter plane on runway next to building."
+ },
+ {
+  "file_name": "000000145620.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000145620.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7185/6905550936_c9859648cf_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 436,
+  "split": "dev",
+  "caption": "a person in protective gear riding a dirtbike."
+ },
+ {
+  "file_name": "000000245448.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000245448.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7369/9008356167_15a9a846a3_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "men in neon vests are in a parking lot with a motorcycle."
+ },
+ {
+  "file_name": "000000554002.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000554002.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8292/7551688628_562524023a_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 425,
+  "split": "dev",
+  "caption": "a small black dog standing behind a crowd of people."
+ },
+ {
+  "file_name": "000000441491.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000441491.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5175/5559005188_b1e31e3f9b_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "three girls share a bite of pizza clowning for the camera."
+ },
+ {
+  "file_name": "000000293300.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000293300.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4150/4833528428_1d9784e8c6_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a man watching two elephants behind a wire fence."
+ },
+ {
+  "file_name": "000000284725.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000284725.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7375/9766932005_d859b2b6da_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a red bus sitting on the side of a road."
+ },
+ {
+  "file_name": "000000308476.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000308476.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5349/9289227058_9b88df7a6f_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "polar bear licking rock near ball and fence."
+ },
+ {
+  "file_name": "000000558854.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000558854.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3269/2979010725_1cf99a0537_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "dev",
+  "caption": "a table with sandwiches, chili, french fries, and a drink."
+ },
+ {
+  "file_name": "000000037751.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000037751.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5472/9665212431_0c4013f384_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a person riding a motorcycle on a gravel road on a hill."
+ },
+ {
+  "file_name": "000000485844.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000485844.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7153/6442687011_accba3604f_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 576,
+  "height": 396,
+  "split": "dev",
+  "caption": "the woman is placing a turkey into a black pan."
+ },
+ {
+  "file_name": "000000230008.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000230008.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6040/6354716703_18487f986e_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 360,
+  "split": "dev",
+  "caption": "a police officer on a motorcycle sitting at the corner."
+ },
+ {
+  "file_name": "000000163682.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000163682.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8030/8031034353_a034cae250_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 427,
+  "height": 640,
+  "split": "dev",
+  "caption": "a man in a blue dress shirt and tie sitting in an office chair."
+ },
+ {
+  "file_name": "000000366884.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000366884.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3486/3939243337_e036a6b538_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a full sized mirror reflecting a man sitting at a desk"
+ },
+ {
+  "file_name": "000000227044.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000227044.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3571/3286874635_d0067e4a1b_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a cat stands in a white bathroom sink."
+ },
+ {
+  "file_name": "000000088485.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000088485.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2593/5721763173_16433bab1c_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "the young man is outside playing a game of frisbee."
+ },
+ {
+  "file_name": "000000309173.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000309173.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3121/2718413687_abbbf4987e_z.jpg",
+  "license": "Attribution License",
+  "width": 335,
+  "height": 500,
+  "split": "dev",
+  "caption": "a stop sign on a pole on a street corner."
+ },
+ {
+  "file_name": "000000140270.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000140270.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8121/8714346440_8ccf87db39_z.jpg",
+  "license": "Attribution License",
+  "width": 600,
+  "height": 400,
+  "split": "dev",
+  "caption": "the woman is riding the horse on the course."
+ },
+ {
+  "file_name": "000000384616.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000384616.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1314/1339398047_b4b50780e4_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "a red fire hydrant sitting on the side of a dirt road."
+ },
+ {
+  "file_name": "000000236914.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000236914.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4004/4345308703_1aa15768bf_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 449,
+  "split": "dev",
+  "caption": "two stuffed animals sit at a table with honey."
+ },
+ {
+  "file_name": "000000163640.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000163640.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4049/4458742220_accdfbe97d_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 457,
+  "split": "dev",
+  "caption": "a couple of men standing in front of a building."
+ },
+ {
+  "file_name": "000000309964.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000309964.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3806/9005108383_1d72da2e59_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "dev",
+  "caption": "a pair of friends sit beneath a massive blue umbrella."
+ },
+ {
+  "file_name": "000000193162.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000193162.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2236/3539928842_1587639bed_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 428,
+  "split": "dev",
+  "caption": "a man on a vehicle in a field and a few animals."
+ },
+ {
+  "file_name": "000000263966.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000263966.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5219/5453955207_7f0f0d7b44_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 424,
+  "split": "dev",
+  "caption": "a horse standing next to a fence being seen through a lens."
+ },
+ {
+  "file_name": "000000348481.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000348481.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/5/6621169_54503c0183_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "many electronics, cords, and wires are arranged on the desk."
+ },
+ {
+  "file_name": "000000280918.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000280918.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2616/4230037345_44aa582d51_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "dev",
+  "caption": "two beautiful young women baking a turkey in a pan.."
+ },
+ {
+  "file_name": "000000140286.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000140286.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2700/4062490884_20b9d0de26_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 521,
+  "split": "dev",
+  "caption": "a white horse pulling a white carriage.on the street"
+ },
+ {
+  "file_name": "000000377723.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000377723.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8354/8303563388_c0b3b1939a_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a blue bus parked in front of a tall building."
+ },
+ {
+  "file_name": "000000289343.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000289343.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4029/4669549715_7db3735de0_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 529,
+  "height": 640,
+  "split": "test",
+  "caption": "a man is riding a large bike through the park."
+ },
+ {
+  "file_name": "000000317433.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000317433.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3565/3476453227_569e599f14_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a man guiding a plow being pulled by two horses."
+ },
+ {
+  "file_name": "000000370208.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000370208.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3114/2576404641_15ee5d5d25_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "the ten speed bike is attached to the pole."
+ },
+ {
+  "file_name": "000000226984.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000226984.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6112/6379468161_42f8770c6c_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a kitchen containing a stove and refrigerator and sink"
+ },
+ {
+  "file_name": "000000411938.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000411938.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5301/5694283812_1ba30885f9_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "people riding bicycles with a teddy bear on a city street"
+ },
+ {
+  "file_name": "000000192047.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000192047.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3270/3672273160_86cc8f405b_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "an all white bathroom consisting of a mirror and sink view."
+ },
+ {
+  "file_name": "000000174482.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000174482.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7020/6478877255_242f741dd1_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 388,
+  "split": "test",
+  "caption": "a bike sits parked next to a street"
+ },
+ {
+  "file_name": "000000578922.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000578922.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3185/3072908271_08764c732a_z.jpg",
+  "license": "Attribution License",
+  "width": 598,
+  "height": 640,
+  "split": "test",
+  "caption": "red flowers sitting in a vase with a red wall behind them."
+ },
+ {
+  "file_name": "000000225757.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000225757.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/55/169097150_692db28c2d_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 367,
+  "split": "test",
+  "caption": "a desk has two monitors and other electronics equipment."
+ },
+ {
+  "file_name": "000000356125.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000356125.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4044/4700894587_75ca790bf5_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a elephant reaching out with some thing with its nose."
+ },
+ {
+  "file_name": "000000519039.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000519039.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8180/7990285797_26e2e119fe_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 299,
+  "split": "test",
+  "caption": "a truck drives in the middle of a neighborhood road."
+ },
+ {
+  "file_name": "000000306733.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000306733.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5217/5538841372_569150936c_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 426,
+  "split": "test",
+  "caption": "well decorated bathroom in a small yellow tinted area."
+ },
+ {
+  "file_name": "000000182611.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000182611.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2484/3827353265_c602667a26_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a man making his plate with a table full of food."
+ },
+ {
+  "file_name": "000000497867.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000497867.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8269/8701618370_819e93d033_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 408,
+  "split": "test",
+  "caption": "a bus full of people drives down a city street"
+ },
+ {
+  "file_name": "000000458255.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000458255.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4047/4532143755_023427b4e1_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 428,
+  "split": "test",
+  "caption": "a woman laying in bed reading a book with a cat sitting on top"
+ },
+ {
+  "file_name": "000000142324.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000142324.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3506/3178197954_0b83761bef_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a group of people riding motorcycles and bikes down a city street."
+ },
+ {
+  "file_name": "000000501523.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000501523.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2366/2120032404_e952360121_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a black cat is sitting in a bathroom sink."
+ },
+ {
+  "file_name": "000000505573.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000505573.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2548/4212511559_1ce385f2eb_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 359,
+  "height": 640,
+  "split": "test",
+  "caption": "the dog is curious about what is behind the camera."
+ },
+ {
+  "file_name": "000000038829.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000038829.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7033/6799538227_e49c4d13bc_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a man on his bike with his friend riding on the back"
+ },
+ {
+  "file_name": "000000002592.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000002592.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3271/2864950455_3f5b5086da_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 366,
+  "split": "test",
+  "caption": "a large knife is sitting in front of a mug has a skull and crossbones."
+ },
+ {
+  "file_name": "000000092091.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000092091.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/139/323168465_c96e2a633d_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a young girl plays with a teddy bear and puts a brush in her mouth."
+ },
+ {
+  "file_name": "000000078823.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000078823.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/9/13918737_12ed28cb16_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a dog that is sitting on top of a brown car"
+ },
+ {
+  "file_name": "000000460229.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000460229.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3572/5744200926_082c11c43c_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 383,
+  "height": 640,
+  "split": "test",
+  "caption": "a blue pickup truck stopped at a stop sign"
+ },
+ {
+  "file_name": "000000562207.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000562207.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1412/5179186821_35c8b4d55d_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 425,
+  "split": "test",
+  "caption": "three people standing next to an elephant along a river."
+ },
+ {
+  "file_name": "000000213445.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000213445.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4007/4463515326_b08b55025f_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 408,
+  "height": 500,
+  "split": "test",
+  "caption": "a cat is sitting in a small bowl on the table."
+ },
+ {
+  "file_name": "000000172571.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000172571.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5101/5593927388_ef06e5c821_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 361,
+  "split": "test",
+  "caption": "chicago style deep dish pizza with tomato sauce and sausage."
+ },
+ {
+  "file_name": "000000472298.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000472298.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7324/10094423453_6df94de370_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 387,
+  "split": "test",
+  "caption": "two people riding in a boat in a river"
+ },
+ {
+  "file_name": "000000176446.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000176446.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4144/5147299912_ab3a207971_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a rock like table with a notebook and pen on it"
+ },
+ {
+  "file_name": "000000184384.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000184384.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2773/4104976058_0762616336_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a bluebery cake is on a plate and is topped with butter."
+ },
+ {
+  "file_name": "000000396863.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000396863.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6141/6017526843_2cbec9c29c_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 426,
+  "split": "test",
+  "caption": "a young girl riding a horse next to a lake."
+ },
+ {
+  "file_name": "000000244833.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000244833.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/158/363794430_2e2acd5c8b_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 428,
+  "split": "test",
+  "caption": "a yellow and a green motorcycle in the back of an auditorium."
+ },
+ {
+  "file_name": "000000183648.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000183648.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7036/6831168586_3da6ec2bd6_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 428,
+  "split": "test",
+  "caption": "two men and one woman in front of an elephant."
+ },
+ {
+  "file_name": "000000354829.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000354829.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/5/7213514_c15cc3c285_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "the rain is pouring on the white car on the street."
+ },
+ {
+  "file_name": "000000076547.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000076547.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8557/8771723390_13dc9d18fa_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a man operates a laptop at a table in a train station."
+ },
+ {
+  "file_name": "000000565778.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000565778.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5523/9117236902_bea84134a9_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 400,
+  "split": "test",
+  "caption": "a blue commuter train traveling towards a train tunnel."
+ },
+ {
+  "file_name": "000000177357.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000177357.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3727/9439655011_ab8c36b62b_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 396,
+  "split": "test",
+  "caption": "a surfer in the ocean trying not to wipeout."
+ },
+ {
+  "file_name": "000000007281.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000007281.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4112/5022207571_74aab92fd5_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 361,
+  "split": "test",
+  "caption": "two guys horseback riding and playing on the beach."
+ },
+ {
+  "file_name": "000000301061.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000301061.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2825/8792062042_ba951ecba4_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "an elephant in the back of a truck trailer."
+ },
+ {
+  "file_name": "000000486112.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000486112.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8389/8473766755_5d338e71a7_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a man sprays an elephant with a water hose."
+ },
+ {
+  "file_name": "000000157390.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000157390.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3283/3133952076_f93ce671e3_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "white bowl full of chopped carrots and broccoli."
+ },
+ {
+  "file_name": "000000258541.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000258541.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1264/4724245646_f1b0d7b0cf_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 336,
+  "height": 448,
+  "split": "test",
+  "caption": "a man wearing a neck tie and a white shirt."
+ },
+ {
+  "file_name": "000000513283.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000513283.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2428/3749662939_d86eaa8c8d_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 520,
+  "split": "test",
+  "caption": "a small toy sits on a plate with pizza and crusts."
+ },
+ {
+  "file_name": "000000507575.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000507575.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2009/2229775674_9d29e7b964_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a computer desk with electronics on it and other desk accessories"
+ },
+ {
+  "file_name": "000000553990.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000553990.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8539/8686063159_82aa07943f_z.jpg",
+  "license": "Attribution License",
+  "width": 600,
+  "height": 400,
+  "split": "test",
+  "caption": "a woman is riding a horse as it jumps over a bar."
+ },
+ {
+  "file_name": "000000382111.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000382111.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6083/6055128278_1e45691f0a_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "two men are riding on horses at a gas station."
+ },
+ {
+  "file_name": "000000218439.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000218439.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3031/2759863463_c0315a2405_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a kid on a bed with dozens of photos on the wall behind him."
+ },
+ {
+  "file_name": "000000163611.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000163611.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4094/4910578162_c50ca440f5_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a pizza sitting on top of a metal pan on a table."
+ },
+ {
+  "file_name": "000000490171.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000490171.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1396/552454479_2adb976eb8_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a man and a dog riding a surf board in the water ."
+ },
+ {
+  "file_name": "000000405432.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000405432.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3464/3257302265_c15dcb4deb_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "donuts and a bag of beans on a table with remote."
+ },
+ {
+  "file_name": "000000191288.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000191288.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3733/9192472019_8099077709_z.jpg",
+  "license": "Attribution License",
+  "width": 600,
+  "height": 400,
+  "split": "test",
+  "caption": "a horse rider on a brown horse going over a tall jump."
+ },
+ {
+  "file_name": "000000452891.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000452891.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5248/5338593213_ff3e643720_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 478,
+  "height": 640,
+  "split": "test",
+  "caption": "a white dog standing on top of a wooden bench."
+ },
+ {
+  "file_name": "000000194940.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000194940.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2090/2142758257_707f956d3d_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "three bowls filled with vegetables on top of a table."
+ },
+ {
+  "file_name": "000000486040.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000486040.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4118/4932121994_94daaf6998_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "the laptop computer is on the desk under the light."
+ },
+ {
+  "file_name": "000000012748.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000012748.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7295/9090127695_6dc690f776_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "man holding a baby and petting a horse"
+ },
+ {
+  "file_name": "000000136715.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000136715.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8186/8366230936_7b5da87647_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 425,
+  "split": "test",
+  "caption": "a policeman on a motorcycle leads the way in a parade."
+ },
+ {
+  "file_name": "000000494188.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000494188.jpg",
+  "flickr_url": "http://farm2.staticflickr.com/1129/3166449629_c2a73ebb21_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a crow walking along the floor next to seated people."
+ },
+ {
+  "file_name": "000000044068.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000044068.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/50/116979227_f90cfed55d_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a teddy bear sits and relaxes on a red chair."
+ },
+ {
+  "file_name": "000000255912.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000255912.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5241/5376282874_223bf699c6_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 359,
+  "split": "test",
+  "caption": "meat sandwich on a roll with greens on a plate."
+ },
+ {
+  "file_name": "000000416837.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000416837.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6210/6076000352_33c4523167_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a brown cow grazing on grass on a mountain."
+ },
+ {
+  "file_name": "000000169076.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000169076.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5246/5273035490_e6744f7645_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 612,
+  "height": 612,
+  "split": "test",
+  "caption": "a dog laying in a room near a television and dresser."
+ },
+ {
+  "file_name": "000000488251.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000488251.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2822/9219821274_18b3f6bc28_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 360,
+  "split": "test",
+  "caption": "a man is posing for a picture while holding the reigns"
+ },
+ {
+  "file_name": "000000158660.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000158660.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8378/8540545610_07dea731b7_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 612,
+  "height": 612,
+  "split": "test",
+  "caption": "a bowl of bananas and a bowl of apples in a kitchen"
+ },
+ {
+  "file_name": "000000327769.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000327769.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/207/501495782_5d0ed9299e_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 424,
+  "split": "test",
+  "caption": "a cat curled up in a white bathroom sink."
+ },
+ {
+  "file_name": "000000103723.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000103723.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4146/5068005393_7cdb5299c8_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "an elephant in a zoo walks around slowly"
+ },
+ {
+  "file_name": "000000378284.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000378284.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8473/8137380573_04e6f542a0_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a person sits across from a pizza ready to be served."
+ },
+ {
+  "file_name": "000000174123.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000174123.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3023/2334881948_0838093fde_z.jpg",
+  "license": "Attribution License",
+  "width": 500,
+  "height": 399,
+  "split": "test",
+  "caption": "a person holding a knife and fork over a pizza"
+ },
+ {
+  "file_name": "000000291664.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000291664.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4039/4482092753_bbaa19ee38_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 588,
+  "height": 640,
+  "split": "test",
+  "caption": "a dog sniffing a red fire hydrant near grass"
+ },
+ {
+  "file_name": "000000015956.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000015956.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4057/5078510649_c131c12862_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a woman and a horse in a barn with dirt floor."
+ },
+ {
+  "file_name": "000000098633.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000098633.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3643/3604833749_f2b1bf6dbf_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 428,
+  "height": 640,
+  "split": "test",
+  "caption": "a white square cake with five strawberries on the top"
+ },
+ {
+  "file_name": "000000378515.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000378515.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4042/4551169640_a8d9d37306_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 425,
+  "height": 640,
+  "split": "test",
+  "caption": "vendors selling produce at an outside market."
+ },
+ {
+  "file_name": "000000377486.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000377486.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8025/6994910088_b2493c81c7_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a horse with a person riding on top of it"
+ },
+ {
+  "file_name": "000000251140.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000251140.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/37/86075448_628fbb6873_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 375,
+  "height": 500,
+  "split": "test",
+  "caption": "there is an image of a photo of a man and a bike"
+ },
+ {
+  "file_name": "000000417465.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000417465.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7226/6933762244_e0aec12df9_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 425,
+  "split": "test",
+  "caption": "a bear sitting on a log with a really long tongue"
+ },
+ {
+  "file_name": "000000455301.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000455301.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8272/8697095831_3f7d70cd18_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 481,
+  "split": "test",
+  "caption": "a baby girl and her mom are looking at a book"
+ },
+ {
+  "file_name": "000000080057.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000080057.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2324/2140853024_dffb82fedb_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 423,
+  "height": 640,
+  "split": "test",
+  "caption": "a teddy bear with a hammer next to a peg board toy."
+ },
+ {
+  "file_name": "000000070048.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000070048.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6063/6125228801_3603990d04_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "the tray has a sandwich and two bowls near a beverage."
+ },
+ {
+  "file_name": "000000105014.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000105014.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7068/6933079123_192a8798bf_z.jpg",
+  "license": "Attribution License",
+  "width": 427,
+  "height": 640,
+  "split": "test",
+  "caption": "a large salad bowl with a fork on the side on a flowered table.."
+ },
+ {
+  "file_name": "000000132408.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000132408.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3556/3477357156_7ae90323c6_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 429,
+  "height": 640,
+  "split": "test",
+  "caption": "two brown horses pull a plow, steered by a man behind."
+ },
+ {
+  "file_name": "000000062554.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000062554.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5021/5560942229_40538af5b5_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 428,
+  "split": "test",
+  "caption": "a bowl of broccoli, noodles and other various foods."
+ },
+ {
+  "file_name": "000000360661.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000360661.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3670/9709793032_f9ee4f0aa2_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "people riding on horses as the run on a beach."
+ },
+ {
+  "file_name": "000000291791.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000291791.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7407/9120226816_110da6cb9f_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 499,
+  "split": "test",
+  "caption": "two people standing near a motorcycle on the grass"
+ },
+ {
+  "file_name": "000000520301.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000520301.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2556/4134376909_41f1ae66f5_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a brown dog is looking outside of the car window."
+ },
+ {
+  "file_name": "000000367680.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000367680.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/22/34251540_bec994ec35_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 450,
+  "height": 338,
+  "split": "test",
+  "caption": "cars, truck and carriages are traveling on the road"
+ },
+ {
+  "file_name": "000000320554.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000320554.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2465/3685293447_ae7122dc8e_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "a black cat laying in the sun under a bench"
+ },
+ {
+  "file_name": "000000069213.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000069213.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2521/4217307645_edddb58325_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "two men in blazers and fedoras with a moped in the background."
+ },
+ {
+  "file_name": "000000263796.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000263796.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5089/5207248875_b15e56b122_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "an old toilet painted red with a wooden lid."
+ },
+ {
+  "file_name": "000000006763.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000006763.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2713/4355357585_8401927d2a_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 375,
+  "height": 500,
+  "split": "test",
+  "caption": "a happy man and woman pose for a picture."
+ },
+ {
+  "file_name": "000000519208.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000519208.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5443/9135914617_3b723dd387_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 406,
+  "split": "test",
+  "caption": "a man standing next to an elephant next to his trunk"
+ },
+ {
+  "file_name": "000000284698.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000284698.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/26/43296265_04da476d1a_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 375,
+  "height": 500,
+  "split": "test",
+  "caption": "a man taking a picture in a side car mirror with his cell phone."
+ },
+ {
+  "file_name": "000000419312.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000419312.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3276/3064530534_3b508c25c6_z.jpg",
+  "license": "Attribution License",
+  "width": 375,
+  "height": 500,
+  "split": "test",
+  "caption": "plates loaded with thanksgiving dinner and dessert with two glasses."
+ },
+ {
+  "file_name": "000000215778.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000215778.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2550/3728951244_f7df6b91ba_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a laptop is sitting on a computer desk."
+ },
+ {
+  "file_name": "000000477623.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000477623.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8110/8606428228_933c1303c5_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a close up of a train on a track with trees in the background"
+ },
+ {
+  "file_name": "000000356968.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000356968.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4040/5079168442_a06e49f57a_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a lone horse walking through a grassy field."
+ },
+ {
+  "file_name": "000000195842.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000195842.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3601/3632189307_4ae56e1386_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a person standing in a living room with a remote control"
+ },
+ {
+  "file_name": "000000476258.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000476258.jpg",
+  "flickr_url": "http://farm7.staticflickr.com/6231/6338462434_97b55c2888_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 367,
+  "split": "test",
+  "caption": "a man with a helmet on riding on an electrical skateboard."
+ },
+ {
+  "file_name": "000000475484.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000475484.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7178/6922230747_2f4dc0572f_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 426,
+  "height": 640,
+  "split": "test",
+  "caption": "a photograph of a highly decorated parking meter."
+ },
+ {
+  "file_name": "000000203095.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000203095.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/191/478558839_414154f423_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a bunch of cut meat sitting on a cutting board."
+ },
+ {
+  "file_name": "000000546823.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000546823.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2336/2346306710_d25a24fda5_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a small pony a with two smaller ponies standing in front of it"
+ },
+ {
+  "file_name": "000000430073.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000430073.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8356/8322095536_2f8d8eebd3_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a large, white cow walking through the streets of a small town"
+ },
+ {
+  "file_name": "000000086582.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000086582.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7352/9656118921_b3013a72e6_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a laptop computer sitting on top of a desk."
+ },
+ {
+  "file_name": "000000105912.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000105912.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2279/2054234754_27cdb35bd4_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "a red fire hydrant is on the brick sidewalk."
+ },
+ {
+  "file_name": "000000292024.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000292024.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8059/8287537361_70457bd6d0_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 612,
+  "height": 612,
+  "split": "test",
+  "caption": "a lady wearing glasses looking at a large pizza"
+ },
+ {
+  "file_name": "000000434204.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000434204.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3053/2992299514_73c1a1fee5_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 500,
+  "height": 333,
+  "split": "test",
+  "caption": "a pavement where a person foot are seen having skates."
+ },
+ {
+  "file_name": "000000222991.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000222991.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8050/8431631488_be42760770_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "an umbrella and rain boots sitting on a rug in a corner."
+ },
+ {
+  "file_name": "000000267169.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000267169.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7228/7362215638_f395e68601_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 428,
+  "split": "test",
+  "caption": "a baby elephant drinking milk out of a bottle"
+ },
+ {
+  "file_name": "000000199236.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000199236.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2888/8805979162_a6080494a6_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 424,
+  "split": "test",
+  "caption": "a jouster rides on a horse through a field while an audience watches."
+ },
+ {
+  "file_name": "000000153217.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000153217.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/32/36546844_5d6e8e5c37_z.jpg",
+  "license": "Attribution License",
+  "width": 375,
+  "height": 500,
+  "split": "test",
+  "caption": "a cat walks next to a motorcycle on a sidewalk."
+ },
+ {
+  "file_name": "000000174004.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000174004.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8095/8472162812_8ea4afd483_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a truck is sitting in the middle of a wooded area."
+ },
+ {
+  "file_name": "000000074209.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000074209.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7147/6583432999_3ec6f513bd_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a modern kitchen and with snacks set on the table."
+ },
+ {
+  "file_name": "000000122166.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000122166.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3021/2581636027_11c600d5d0_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a woman on a bike rides on the street in front of cars."
+ },
+ {
+  "file_name": "000000300233.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000300233.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4067/4441500485_701b67d8ac_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 489,
+  "split": "test",
+  "caption": "a close up of a bowl of uncooked rice and a jar of oil."
+ },
+ {
+  "file_name": "000000048396.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000048396.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8111/8655578199_071e3e3c80_z.jpg",
+  "license": "Attribution-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a woman holding a knife about to cut some cake"
+ },
+ {
+  "file_name": "000000371677.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000371677.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3596/3462811561_4af8a2ecff_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a couple of computer monitors sitting on top of a wooden desk."
+ },
+ {
+  "file_name": "000000093353.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000093353.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4015/4278420367_021e8ec0e5_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a piece of bread with a hot dog in the middle is shown."
+ },
+ {
+  "file_name": "000000193926.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000193926.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4089/4979494682_5541df49d6_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 477,
+  "split": "test",
+  "caption": "four different photos of bananas and banana holders."
+ },
+ {
+  "file_name": "000000212453.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000212453.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4061/4695941443_793f77bba9_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a white toilet in a trendy wall papered bathroom."
+ },
+ {
+  "file_name": "000000160012.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000160012.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4009/4409615060_2f5554e232_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 461,
+  "split": "test",
+  "caption": "a pizza that is sitting on a wooden platter."
+ },
+ {
+  "file_name": "000000473406.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000473406.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3422/3941022247_9b39c55b5a_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a little girl sitting on a kitchen counter next to a plate of food."
+ },
+ {
+  "file_name": "000000201934.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000201934.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/14/15602482_41fd96ddb6_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "a white bus parked next to a sidewalk near a fence."
+ },
+ {
+  "file_name": "000000301421.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000301421.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3222/2511994966_2a82bf9b43_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a computer is sitting on a home office work desk."
+ },
+ {
+  "file_name": "000000022755.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000022755.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8101/8597825681_a22b2ce185_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 479,
+  "split": "test",
+  "caption": "a rear view mirror sitting on the side of a yellow bus."
+ },
+ {
+  "file_name": "000000207538.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000207538.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3304/3576478883_77ba5122be_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "a white microwave hangs above the oven under cabinets"
+ },
+ {
+  "file_name": "000000216497.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000216497.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7158/6809308987_c436d66d6b_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a kitchen with a stove a table some chairs and a sink"
+ },
+ {
+  "file_name": "000000177015.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000177015.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/131/355302776_1d1215b7c1_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a man using his laptop while his cat looks at the screen"
+ },
+ {
+  "file_name": "000000395343.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000395343.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3564/3596696790_269d0d976b_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a beautiful picture of a table full of flower vases."
+ },
+ {
+  "file_name": "000000492282.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000492282.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3086/2567250393_eb51096d65_z.jpg",
+  "license": "Attribution License",
+  "width": 480,
+  "height": 640,
+  "split": "test",
+  "caption": "a couple of people who are on the back of a horse."
+ },
+ {
+  "file_name": "000000047819.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000047819.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/185/406856735_3f6f005234_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "a man standing next to a donkey loaded with luggage"
+ },
+ {
+  "file_name": "000000163257.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000163257.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7254/6916600506_4bd8939e60_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 425,
+  "height": 640,
+  "split": "test",
+  "caption": "a man holding a pink umbrella standing on his tip toes."
+ },
+ {
+  "file_name": "000000321557.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000321557.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8043/8113787467_31a6ee0ecf_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 547,
+  "height": 640,
+  "split": "test",
+  "caption": "a motorcycle that is sitting on a brick floor."
+ },
+ {
+  "file_name": "000000513484.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000513484.jpg",
+  "flickr_url": "http://farm8.staticflickr.com/7238/7032202423_92e7d391c0_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 425,
+  "split": "test",
+  "caption": "a brown bear leans on the concrete and looks up."
+ },
+ {
+  "file_name": "000000439715.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000439715.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3544/3800625624_4bd87128c6_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "person in red peacoat and hat riding a horse."
+ },
+ {
+  "file_name": "000000229997.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000229997.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2771/4517379000_2189421767_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "black bear outside with large birds and fallen trees."
+ },
+ {
+  "file_name": "000000422998.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000422998.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4017/4477787343_8ec191bb20_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a person makes a sandwich on a paper plate."
+ },
+ {
+  "file_name": "000000215723.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000215723.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2794/4366396806_83e920de19_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "two men in neon yellow safety jackets sharing a meal next to a food car."
+ },
+ {
+  "file_name": "000000097924.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000097924.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8527/8546652580_94dbb43241_z.jpg",
+  "license": "Attribution License",
+  "width": 600,
+  "height": 400,
+  "split": "test",
+  "caption": "three people are loading a horse into a horse trailer."
+ },
+ {
+  "file_name": "000000195918.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000195918.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4030/4301032236_f1bb979618_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 428,
+  "split": "test",
+  "caption": "a couple of computer monitors sitting on top of a desk."
+ },
+ {
+  "file_name": "000000079034.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000079034.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8383/8524698844_3ea704feb2_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a blue fire hydrant standing close to a tree"
+ },
+ {
+  "file_name": "000000273232.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000273232.jpg",
+  "flickr_url": "http://farm4.staticflickr.com/3582/3961718403_3c9f6d4c9a_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 425,
+  "split": "test",
+  "caption": "a man and his dog are coming out of the water"
+ },
+ {
+  "file_name": "000000455937.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000455937.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5024/5642140110_5beb8ef4b4_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a man sitting on a chair playing a video game."
+ },
+ {
+  "file_name": "000000257370.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000257370.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/140/322298953_74933aba3d_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "two people are playing a baseball video game"
+ },
+ {
+  "file_name": "000000186980.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000186980.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8487/8164909702_0730bc8dcd_z.jpg",
+  "license": "Attribution-NonCommercial-ShareAlike License",
+  "width": 457,
+  "height": 640,
+  "split": "test",
+  "caption": "a table sitting in a kitchen area with a fridge"
+ },
+ {
+  "file_name": "000000341469.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000341469.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8123/8659803549_02c7baa8a3_z.jpg",
+  "license": "Attribution License",
+  "width": 457,
+  "height": 640,
+  "split": "test",
+  "caption": "a person standing next to a pile of luggage bags"
+ },
+ {
+  "file_name": "000000309938.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000309938.jpg",
+  "flickr_url": "http://farm3.staticflickr.com/2460/3742502573_02458ab759_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a small brown dog laying on top of a couch."
+ },
+ {
+  "file_name": "000000206838.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000206838.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4073/4896178637_620b092e2d_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "two women in bikinis on horses stand in the ocean."
+ },
+ {
+  "file_name": "000000343934.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000343934.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5339/10051858643_11783d3e9f_z.jpg",
+  "license": "Attribution License",
+  "width": 640,
+  "height": 480,
+  "split": "test",
+  "caption": "a blue motorcycle sitting beside a wall covered with tagging"
+ },
+ {
+  "file_name": "000000039670.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000039670.jpg",
+  "flickr_url": "http://farm6.staticflickr.com/5126/5356882985_a7f77c2a0d_z.jpg",
+  "license": "Attribution-NonCommercial License",
+  "width": 640,
+  "height": 640,
+  "split": "test",
+  "caption": "a train drives down a narrow track surrounded by trees."
+ },
+ {
+  "file_name": "000000555009.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000555009.jpg",
+  "flickr_url": "http://farm1.staticflickr.com/22/30339463_78c837ba54_z.jpg",
+  "license": "Attribution-ShareAlike License",
+  "width": 500,
+  "height": 375,
+  "split": "test",
+  "caption": "a variety of computer equipment sitting on a desk."
+ },
+ {
+  "file_name": "000000517832.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000517832.jpg",
+  "flickr_url": "http://farm5.staticflickr.com/4137/4921209955_92acc115ff_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 640,
+  "split": "test",
+  "caption": "a dog sitting in an orange chair looking at someone"
+ },
+ {
+  "file_name": "000000481582.jpg",
+  "url": "http://images.cocodataset.org/val2017/000000481582.jpg",
+  "flickr_url": "http://farm9.staticflickr.com/8238/8520327356_09d54778c4_z.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "width": 640,
+  "height": 427,
+  "split": "test",
+  "caption": "a group of people are with a horse in a stable"
+ }
+]

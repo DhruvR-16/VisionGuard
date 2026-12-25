@@ -79,8 +79,10 @@ Thumbs.db
 *.onnx
 *.safetensors
 checkpoints/
-models/
 weights/
+
+# COCO photos (fetch with: python run.py download-data)
+/data/images_coco/
 
 # Logs & Temporary outputs
 *.log
