@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-"""
-Entry point for running VisionGuard CLI or starting the FastAPI server.
-"""
+"""Run VisionGuard from a checkout: python run.py --help"""
 
 from visionguard.cli import main
 

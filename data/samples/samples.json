@@ -1,0 +1,37 @@
+[
+  {
+    "file": "stop_sign.jpg",
+    "response": "A red sign is on a pole. The sign says \"YIELD\".",
+    "license": "CC BY 2.0",
+    "coco_url": "http://images.cocodataset.org/val2017/000000309173.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3121/2718413687_abbbf4987e_z.jpg"
+  },
+  {
+    "file": "boat.jpg",
+    "response": "A man in a hat is standing next to a dog. There is a surfboard. The dog is black.",
+    "license": "CC BY 2.0",
+    "coco_url": "http://images.cocodataset.org/val2017/000000190140.jpg",
+    "flickr_url": "http://farm7.staticflickr.com/6118/6216901971_786976ff66_z.jpg"
+  },
+  {
+    "file": "couch.jpg",
+    "response": "Three dogs are sleeping on a couch. There is a cat.",
+    "license": "CC BY 2.0",
+    "coco_url": "http://images.cocodataset.org/val2017/000000236784.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2380/2222474135_825753ebbd_z.jpg"
+  },
+  {
+    "file": "horse.jpg",
+    "response": "A person is riding a horse. The horse is wearing a hat. There is no car.",
+    "license": "CC BY 2.0",
+    "coco_url": "http://images.cocodataset.org/val2017/000000454798.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8108/8653189194_05e2d93b19_z.jpg"
+  },
+  {
+    "file": "bus.jpg",
+    "response": "A red bus is next to a black car. The bus is left of a fire hydrant. The photo was taken in 2009.",
+    "license": "CC BY 2.0",
+    "coco_url": "http://images.cocodataset.org/val2017/000000284725.jpg",
+    "flickr_url": "http://farm8.staticflickr.com/7375/9766932005_d859b2b6da_z.jpg"
+  }
+]
