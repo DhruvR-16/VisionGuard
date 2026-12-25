@@ -1,6 +1,6 @@
 # VisionGuard
 
-[![CI](https://github.com/DhruvR-16/VGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/DhruvR-16/VGuard/actions/workflows/ci.yml)
+[![CI](https://github.com/DhruvR-16/VisionGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/DhruvR-16/VisionGuard/actions/workflows/ci.yml)
 
 Vision-language models describe things that are not in the picture. VisionGuard takes an image and a model's response, splits the response into atomic claims, checks each one with computer vision models, and rewrites the response without the claims the image contradicts.
 
@@ -108,8 +108,8 @@ If a model cannot be loaded, the pipeline raises an error. It never falls back t
 Tested with Python 3.12 and 3.13. Claims about visible text also need Tesseract (`brew install tesseract` or `apt install tesseract-ocr`). The first run downloads about 1.1 GB of weights.
 
 ```bash
-git clone https://github.com/DhruvR-16/VGuard.git
-cd VGuard
+git clone https://github.com/DhruvR-16/VisionGuard.git
+cd VisionGuard
 pip install -r requirements.txt
 python run.py serve        # dashboard on http://127.0.0.1:8000
 ```
