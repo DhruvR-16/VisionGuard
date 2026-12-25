@@ -1,0 +1,825 @@
+{
+  "split": "test",
+  "photos": 150,
+  "claims": 754,
+  "share_true": 0.5,
+  "bootstrap": "2000 resamples of whole photos, 95% percentile intervals",
+  "methods": {
+    "Text only (blind)": {
+      "n": 754,
+      "accuracy": 0.5451,
+      "accuracy_ci": [
+        0.5073,
+        0.586
+      ],
+      "auroc": 0.5606,
+      "auroc_ci": [
+        0.5202,
+        0.6043
+      ],
+      "hallucination_f1": 0.5433,
+      "calibration_error": 0.046,
+      "brier": 0.2533
+    },
+    "CLIP similarity": {
+      "n": 754,
+      "accuracy": 0.5411,
+      "accuracy_ci": [
+        0.5099,
+        0.5739
+      ],
+      "auroc": 0.56,
+      "auroc_ci": [
+        0.5245,
+        0.5974
+      ],
+      "hallucination_f1": 0.5435,
+      "calibration_error": 0.0286,
+      "brier": 0.2467
+    },
+    "ViLT judging the sentence": {
+      "n": 754,
+      "accuracy": 0.6711,
+      "accuracy_ci": [
+        0.6384,
+        0.7015
+      ],
+      "auroc": 0.7517,
+      "auroc_ci": [
+        0.7195,
+        0.7815
+      ],
+      "hallucination_f1": 0.6612,
+      "calibration_error": 0.0689,
+      "brier": 0.2029
+    },
+    "Specialists only": {
+      "n": 754,
+      "accuracy": 0.8289,
+      "accuracy_ci": [
+        0.7968,
+        0.8577
+      ],
+      "auroc": 0.9119,
+      "auroc_ci": [
+        0.8848,
+        0.9345
+      ],
+      "hallucination_f1": 0.8282,
+      "calibration_error": 0.046,
+      "brier": 0.1194
+    },
+    "Structured VQA only": {
+      "n": 754,
+      "accuracy": 0.8302,
+      "accuracy_ci": [
+        0.8,
+        0.8594
+      ],
+      "auroc": 0.9117,
+      "auroc_ci": [
+        0.8867,
+        0.9355
+      ],
+      "hallucination_f1": 0.828,
+      "calibration_error": 0.0384,
+      "brier": 0.1188
+    },
+    "VisionGuard": {
+      "n": 754,
+      "accuracy": 0.8793,
+      "accuracy_ci": [
+        0.8543,
+        0.9039
+      ],
+      "auroc": 0.9469,
+      "auroc_ci": [
+        0.9287,
+        0.9641
+      ],
+      "hallucination_f1": 0.8817,
+      "calibration_error": 0.0323,
+      "brier": 0.0892
+    }
+  },
+  "ablations": {
+    "Equal weights": {
+      "n": 754,
+      "accuracy": 0.8859,
+      "accuracy_ci": [
+        0.8602,
+        0.9099
+      ],
+      "auroc": 0.9455,
+      "auroc_ci": [
+        0.9267,
+        0.9627
+      ],
+      "hallucination_f1": 0.8874,
+      "calibration_error": 0.0655,
+      "brier": 0.0926
+    },
+    "Without dependency propagation": {
+      "n": 754,
+      "accuracy": 0.8886,
+      "accuracy_ci": [
+        0.8657,
+        0.912
+      ],
+      "auroc": 0.9565,
+      "auroc_ci": [
+        0.9404,
+        0.9708
+      ],
+      "hallucination_f1": 0.8889,
+      "calibration_error": 0.0377,
+      "brier": 0.0829
+    }
+  },
+  "visionguard_minus": {
+    "Text only (blind)": {
+      "accuracy_gain": 0.3342,
+      "ci": [
+        0.2889,
+        0.379
+      ]
+    },
+    "CLIP similarity": {
+      "accuracy_gain": 0.3382,
+      "ci": [
+        0.3007,
+        0.3778
+      ]
+    },
+    "ViLT judging the sentence": {
+      "accuracy_gain": 0.2082,
+      "ci": [
+        0.1762,
+        0.2434
+      ]
+    },
+    "Specialists only": {
+      "accuracy_gain": 0.0504,
+      "ci": [
+        0.0226,
+        0.0807
+      ]
+    },
+    "Structured VQA only": {
+      "accuracy_gain": 0.0491,
+      "ci": [
+        0.0293,
+        0.0703
+      ]
+    },
+    "Equal weights": {
+      "accuracy_gain": -0.0066,
+      "ci": [
+        -0.0186,
+        0.0053
+      ]
+    },
+    "Without dependency propagation": {
+      "accuracy_gain": -0.0093,
+      "ci": [
+        -0.0186,
+        0.0
+      ]
+    }
+  },
+  "accuracy_by_type": {
+    "color": {
+      "n": 53,
+      "Text only (blind)": 0.5472,
+      "CLIP similarity": 0.6038,
+      "ViLT judging the sentence": 0.9434,
+      "Specialists only": 0.7925,
+      "Structured VQA only": 0.9623,
+      "VisionGuard": 0.9245
+    },
+    "interaction": {
+      "n": 42,
+      "Text only (blind)": 0.6667,
+      "CLIP similarity": 0.5952,
+      "ViLT judging the sentence": 0.8333,
+      "Specialists only": 0.4762,
+      "Structured VQA only": 0.9524,
+      "VisionGuard": 0.9524
+    },
+    "object_count": {
+      "n": 147,
+      "Text only (blind)": 0.5442,
+      "CLIP similarity": 0.4898,
+      "ViLT judging the sentence": 0.5306,
+      "Specialists only": 0.7755,
+      "Structured VQA only": 0.7279,
+      "VisionGuard": 0.7551
+    },
+    "object_existence": {
+      "n": 300,
+      "Text only (blind)": 0.5533,
+      "CLIP similarity": 0.69,
+      "ViLT judging the sentence": 0.8267,
+      "Specialists only": 0.88,
+      "Structured VQA only": 0.88,
+      "VisionGuard": 0.93
+    },
+    "object_existence (negated)": {
+      "n": 150,
+      "Text only (blind)": 0.54,
+      "CLIP similarity": 0.2933,
+      "ViLT judging the sentence": 0.4133,
+      "Specialists only": 0.8733,
+      "Structured VQA only": 0.8467,
+      "VisionGuard": 0.8933
+    },
+    "spatial_relation": {
+      "n": 62,
+      "Text only (blind)": 0.4355,
+      "CLIP similarity": 0.4516,
+      "ViLT judging the sentence": 0.5323,
+      "Specialists only": 0.871,
+      "Structured VQA only": 0.5968,
+      "VisionGuard": 0.8065
+    }
+  },
+  "false_claims_caught": {
+    "attribute_swap": {
+      "n": 26,
+      "recall": 1.0
+    },
+    "count_change": {
+      "n": 73,
+      "recall": 0.7671
+    },
+    "false_interaction": {
+      "n": 22,
+      "recall": 0.9545
+    },
+    "negation": {
+      "n": 75,
+      "recall": 0.92
+    },
+    "object_swap": {
+      "n": 150,
+      "recall": 0.9133
+    },
+    "relation_inversion": {
+      "n": 31,
+      "recall": 0.9677
+    }
+  },
+  "with_abstention": {
+    "answered": 0.9125,
+    "accuracy_when_answered": 0.9142
+  },
+  "risk_coverage": {
+    "Text only (blind)": [
+      {
+        "coverage": 0.05,
+        "accuracy": 0.5263
+      },
+      {
+        "coverage": 0.1,
+        "accuracy": 0.6
+      },
+      {
+        "coverage": 0.15,
+        "accuracy": 0.646
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.6026
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.5851
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.5708
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.5644
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.5695
+      },
+      {
+        "coverage": 0.45,
+        "accuracy": 0.5664
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.5703
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.5639
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.5664
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.5592
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.5606
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.5548
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.5539
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.5507
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.5508
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.5461
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.5451
+      }
+    ],
+    "CLIP similarity": [
+      {
+        "coverage": 0.05,
+        "accuracy": 0.6842
+      },
+      {
+        "coverage": 0.1,
+        "accuracy": 0.6667
+      },
+      {
+        "coverage": 0.15,
+        "accuracy": 0.6549
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.6424
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.6277
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.6018
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.5985
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.5762
+      },
+      {
+        "coverage": 0.45,
+        "accuracy": 0.5634
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.557
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.5566
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.5642
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.5633
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.5492
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.5442
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.5473
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.5476
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.5449
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.5391
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.5411
+      }
+    ],
+    "ViLT judging the sentence": [
+      {
+        "coverage": 0.05,
+        "accuracy": 0.9737
+      },
+      {
+        "coverage": 0.1,
+        "accuracy": 0.9467
+      },
+      {
+        "coverage": 0.15,
+        "accuracy": 0.9292
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.9205
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.8883
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.8496
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.8485
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.8311
+      },
+      {
+        "coverage": 0.45,
+        "accuracy": 0.8142
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.7905
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.7711
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.7456
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.7408
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.7311
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.7173
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.7048
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.6958
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.6907
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.683
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.6711
+      }
+    ],
+    "Specialists only": [
+      {
+        "coverage": 0.05,
+        "accuracy": 1.0
+      },
+      {
+        "coverage": 0.1,
+        "accuracy": 0.9867
+      },
+      {
+        "coverage": 0.15,
+        "accuracy": 0.9735
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.9801
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.9681
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.969
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.9735
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.9735
+      },
+      {
+        "coverage": 0.45,
+        "accuracy": 0.9558
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.9602
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.9446
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.9226
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.9143
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.9072
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.9011
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.8955
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.8846
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.8689
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.8534
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.8289
+      }
+    ],
+    "Structured VQA only": [
+      {
+        "coverage": 0.05,
+        "accuracy": 1.0
+      },
+      {
+        "coverage": 0.1,
+        "accuracy": 0.9333
+      },
+      {
+        "coverage": 0.15,
+        "accuracy": 0.9381
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.947
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.9574
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.9602
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.9621
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.9669
+      },
+      {
+        "coverage": 0.45,
+        "accuracy": 0.9646
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.9629
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.959
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.9491
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.9347
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.9223
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.9117
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.8905
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.8752
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.8586
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.8464
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.8302
+      }
+    ],
+    "VisionGuard": [
+      {
+        "coverage": 0.05,
+        "accuracy": 1.0
+      },
+      {
+        "coverage": 0.1,
+        "accuracy": 1.0
+      },
+      {
+        "coverage": 0.15,
+        "accuracy": 1.0
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.9934
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.9894
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.9867
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.9886
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.9735
+      },
+      {
+        "coverage": 0.45,
+        "accuracy": 0.9735
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.9708
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.9687
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.9668
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.9612
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.9527
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.9452
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.9337
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.9282
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.9146
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.8994
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.8793
+      }
+    ]
+  },
+  "responses": {
+    "responses": 41,
+    "detection_auroc": 0.9233,
+    "false_claims_removed": 0.878,
+    "true_claims_kept": 0.935,
+    "clean_responses_flagged": 0.1707
+  },
+  "human_captions": {
+    "claims": 832,
+    "verdicts": {
+      "SUPPORTED": 661,
+      "CONTRADICTED": 98,
+      "INSUFFICIENT_EVIDENCE": 73
+    },
+    "contradicted_rate": 0.1178,
+    "contradicted_by_type": {
+      "action": {
+        "contradicted": 9,
+        "claims": 75
+      },
+      "attribute": {
+        "contradicted": 4,
+        "claims": 30
+      },
+      "color": {
+        "contradicted": 6,
+        "claims": 37
+      },
+      "identity": {
+        "contradicted": 0,
+        "claims": 1
+      },
+      "interaction": {
+        "contradicted": 21,
+        "claims": 101
+      },
+      "object_count": {
+        "contradicted": 5,
+        "claims": 27
+      },
+      "object_existence": {
+        "contradicted": 29,
+        "claims": 436
+      },
+      "spatial_relation": {
+        "contradicted": 24,
+        "claims": 125
+      }
+    }
+  },
+  "latency": {
+    "device": "mps",
+    "median_seconds_per_caption": 0.663,
+    "p95_seconds": 1.955
+  }
+}
