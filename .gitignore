@@ -81,8 +81,9 @@ Thumbs.db
 checkpoints/
 weights/
 
-# COCO photos (fetch with: python run.py download-data)
+# Photos (fetch with: python run.py download-data)
 /data/images_coco/
+/data/images_open_images/
 
 # Logs & Temporary outputs
 *.log

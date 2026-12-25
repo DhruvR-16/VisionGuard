@@ -6,6 +6,8 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BENCHMARK_DIR = PROJECT_ROOT / "data" / "benchmark"
 BENCHMARK_IMAGES_DIR = PROJECT_ROOT / "data" / "images_coco"
+REAL_OUTPUTS_DIR = PROJECT_ROOT / "data" / "real_outputs"
+REAL_OUTPUTS_IMAGES_DIR = PROJECT_ROOT / "data" / "images_open_images"
 SAMPLES_DIR = PROJECT_ROOT / "data" / "samples"
 RESULTS_DIR = PROJECT_ROOT / "results"
 CALIBRATION_FILE = Path(__file__).resolve().parent / "calibration.json"
