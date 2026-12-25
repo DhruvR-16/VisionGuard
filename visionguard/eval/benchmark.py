@@ -56,6 +56,11 @@ def load_recording(split: str) -> Dict:
         return json.load(f)
 
 
+def save_recording(path, payload: Dict) -> None:
+    with open(path, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as f:       # no timestamp: same outputs, same file
+        f.write(json.dumps(payload, separators=(",", ":")).encode())
+
+
 # ---------------------------------------------------------------- baselines that read the raw sentence
 
 def clip_similarity(ctx: ImageContext, text: str) -> float:
@@ -96,9 +101,7 @@ def record(split: str) -> None:
         outputs[name] = ctx.outputs
         if i % 25 == 24:
             print(f"{split}: {i + 1} photos", flush=True)
-    payload = json.dumps({"device": models.device, "caption_seconds": seconds, "images": outputs}, separators=(",", ":"))
-    with open(_recording_file(split), "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as f:
-        f.write(payload.encode())
+    save_recording(_recording_file(split), {"device": models.device, "caption_seconds": seconds, "images": outputs})
 
 
 # ---------------------------------------------------------------- replay

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Label claims · VisionGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+  <style>
+    main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+    @media (max-width: 800px) { main { grid-template-columns: minmax(0, 1fr); } }
+    #photo { width: 100%; max-height: 70vh; object-fit: contain; border-radius: 6px; background: var(--page); }
+    #claims li { border: 1px solid var(--line); border-radius: 6px; padding: .6rem .75rem; margin-bottom: .6rem; }
+    #claims li.current { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    #claims p { margin: 0 0 .4rem; font-weight: 600; }
+    .choices { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .choices button { background: none; border: 1px solid var(--line); border-radius: 6px; padding: .25rem .7rem; }
+    .choices button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .steps { display: flex; gap: .5rem; align-items: center; }
+    .steps button { background: none; border: 1px solid var(--line); border-radius: 6px; padding: .35rem .9rem; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: .15rem .75rem; margin: .5rem 0 0; }
+    dt { font-weight: 600; } dd { margin: 0; color: var(--muted); }
+    #description { color: var(--muted); white-space: pre-line; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Label claims</h1>
+      <p id="progress" role="status">Loading…</p>
+    </div>
+    <div class="steps"><button id="back">← Back</button><button id="next">Next →</button></div>
+  </header>
+  <main>
+    <section>
+      <img id="photo" alt="Photo to compare the claims with">
+      <p class="hint" id="credit"></p>
+      <details open><summary>What the model wrote</summary><p id="description"></p></details>
+    </section>
+    <section>
+      <ol id="claims"></ol>
+      <details open>
+        <summary>How to decide</summary>
+        <dl>
+          <dt>True (T)</dt><dd>The photo shows it.</dd>
+          <dt>False (F)</dt><dd>The photo shows it is wrong, or the thing it is about is not there.</dd>
+          <dt>Can't tell (U)</dt><dd>The photo does not settle it, or it is a matter of opinion.</dd>
+          <dt>Garbled (G)</dt><dd>Not a sensible sentence, or not what the model wrote.</dd>
+        </dl>
+        <p class="hint">Judge only from the photo. ↑ ↓ change the claim, ← → the photo. Every answer is saved at once.</p>
+      </details>
+    </section>
+  </main>
+  <script>
+    const CHOICES = [["true", "True", "t"], ["false", "False", "f"], ["unclear", "Can't tell", "u"], ["garbled", "Garbled", "g"]];
+    const $ = id => document.getElementById(id);
+    let items = [], labels = {}, photo = 0, claim = 0;
+
+    const answers = item => labels[item.photo] ?? {};
+    const done = item => item.claims.every(c => answers(item)[c]);
+    const status = note => {
+      const finished = items.filter(done).length;
+      $("progress").textContent = `Photo ${photo + 1} of ${items.length} · ${finished} finished${note ? " · " + note : ""}`;
+    };
+
+    function show(nextPhoto) {
+      photo = Math.min(Math.max(nextPhoto, 0), items.length - 1);
+      const item = items[photo];
+      claim = Math.max(item.claims.findIndex(c => !answers(item)[c]), 0);
+      $("photo").src = "/photos/" + encodeURIComponent(item.photo);
+      $("credit").textContent = `Photo: ${item.author}, CC BY 2.0`;
+      $("description").textContent = item.response;
+      draw();
+    }
+
+    function draw(note) {
+      const item = items[photo];
+      $("claims").replaceChildren(...item.claims.map((text, i) => {
+        const row = document.createElement("li"), title = document.createElement("p"), choices = document.createElement("div");
+        row.className = i === claim ? "current" : "";
+        title.textContent = text;
+        choices.className = "choices";
+        choices.append(...CHOICES.map(([value, name]) => {
+          const button = document.createElement("button");
+          button.textContent = name;
+          button.setAttribute("aria-pressed", answers(item)[text] === value);
+          button.onclick = () => { claim = i; choose(value); };
+          return button;
+        }));
+        row.append(title, choices);
+        return row;
+      }));
+      $("back").disabled = photo === 0;
+      $("next").disabled = photo === items.length - 1;
+      status(note);
+    }
+
+    async function choose(value) {
+      const item = items[photo], before = labels[item.photo];
+      labels[item.photo] = { ...before, [item.claims[claim]]: value };
+      claim = Math.min(claim + 1, item.claims.length - 1);
+      draw();
+      try {
+        const reply = await fetch("/api/labels", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ photo: item.photo, claims: labels[item.photo] }),
+        });
+        if (!reply.ok) throw new Error(reply.status);
+      } catch {
+        labels[item.photo] = before;
+        draw("NOT SAVED: is the server still running? Answer again once it is.");
+      }
+    }
+
+    $("back").onclick = () => show(photo - 1);
+    $("next").onclick = () => show(photo + 1);
+    document.addEventListener("keydown", e => {
+      if (e.metaKey || e.ctrlKey || e.altKey || !items.length) return;
+      const choice = CHOICES.find(c => c[2] === e.key.toLowerCase());
+      if (choice) choose(choice[0]);
+      else if (e.key === "ArrowRight") show(photo + 1);
+      else if (e.key === "ArrowLeft") show(photo - 1);
+      else if (e.key === "ArrowDown") { claim = Math.min(claim + 1, items[photo].claims.length - 1); draw(); }
+      else if (e.key === "ArrowUp") { claim = Math.max(claim - 1, 0); draw(); }
+      else return;
+      e.preventDefault();
+    });
+
+    fetch("/api/items").then(r => r.json()).then(data => {
+      ({ items, labels } = data);
+      show(Math.max(items.findIndex(i => !done(i)), 0));
+    }).catch(() => { $("progress").textContent = "Could not load the claims. Is the server running?"; });
+  </script>
+</body>
+</html>

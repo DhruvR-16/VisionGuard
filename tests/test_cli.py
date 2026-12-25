@@ -59,6 +59,10 @@ def test_evaluate_writes_the_published_numbers(run, monkeypatch, tmp_path):
 def test_download_fetches_only_missing_photos(run, monkeypatch, tmp_path):
     photos = [i["file_name"] for i in json.loads((config.BENCHMARK_DIR / "images.json").read_text())]
     monkeypatch.setattr(config, "BENCHMARK_IMAGES_DIR", tmp_path)
+    monkeypatch.setattr(config, "REAL_OUTPUTS_IMAGES_DIR", tmp_path / "other")
+    (tmp_path / "other").mkdir()
+    for photo in json.loads((config.REAL_OUTPUTS_DIR / "photos.json").read_text()):
+        (tmp_path / "other" / photo["file_name"]).write_bytes(b"x")
     for name in photos[1:]:
         (tmp_path / name).write_bytes(b"x")
     fetched = []

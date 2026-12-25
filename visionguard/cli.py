@@ -26,28 +26,31 @@ def analyze(args) -> None:
 
 
 def download_data(args) -> None:
-    """Fetch the benchmark photos listed in images.json from the COCO server."""
+    """Fetch the photos listed in the two manifests from the hosts of COCO and Open Images."""
     import requests
 
-    config.BENCHMARK_IMAGES_DIR.mkdir(parents=True, exist_ok=True)
-    images = json.loads((config.BENCHMARK_DIR / "images.json").read_text())
-    missing = [i for i in images if not (config.BENCHMARK_IMAGES_DIR / i["file_name"]).exists()]
-
-    def fetch(image) -> None:
-        response = requests.get(image["url"], timeout=30)
+    def fetch(job) -> None:
+        url, path = job
+        response = requests.get(url, timeout=30)
         response.raise_for_status()
-        (config.BENCHMARK_IMAGES_DIR / image["file_name"]).write_bytes(response.content)
+        path.write_bytes(response.content)
 
-    with ThreadPoolExecutor(8) as pool:
-        list(pool.map(fetch, missing))
-    print(f"{len(images)} photos in {config.BENCHMARK_IMAGES_DIR} ({len(missing)} downloaded now)")
+    for manifest, folder in ((config.BENCHMARK_DIR / "images.json", config.BENCHMARK_IMAGES_DIR),
+                             (config.REAL_OUTPUTS_DIR / "photos.json", config.REAL_OUTPUTS_IMAGES_DIR)):
+        folder.mkdir(parents=True, exist_ok=True)
+        photos = json.loads(manifest.read_text())
+        missing = [(p["url"], folder / p["file_name"]) for p in photos if not (folder / p["file_name"]).exists()]
+        with ThreadPoolExecutor(8) as pool:
+            list(pool.map(fetch, missing))
+        print(f"{len(photos)} photos in {folder} ({len(missing)} downloaded now)")
 
 
 def record(args) -> None:
-    from visionguard.eval import benchmark
+    from visionguard.eval import benchmark, real_outputs
 
     for split in ("dev", "test"):
         benchmark.record(split)
+    real_outputs.record()
 
 
 def calibrate(args) -> None:
@@ -66,6 +69,26 @@ def evaluate(args) -> None:
         low, high = m["accuracy_ci"]
         print(f"{name:32}{m['accuracy']:>10.3f}{f'{low:.3f}-{high:.3f}':>16}{m['auroc']:>8.3f}{m['calibration_error']:>7.3f}")
     print(f"\nEverything else is in {config.RESULTS_DIR / (args.split + '.json')}")
+
+
+def label(args) -> None:
+    import uvicorn
+
+    print(f"Open http://127.0.0.1:{args.port}")
+    uvicorn.run("visionguard.eval.labelling:app", host="127.0.0.1", port=args.port, log_level="warning")
+
+
+def evaluate_real(args) -> None:
+    from visionguard.eval import real_outputs
+
+    r = real_outputs.evaluate()
+    print(f"{r['claims']} claims from {r['photos']} of {r['photos_total']} descriptions; {r['share_false']:.0%} are false. Labels: {r['labels']}\n")
+    for name, m in r["methods"].items():
+        print(f"{name:32}AUROC {m['auroc']:.3f} ({m['auroc_ci'][0]:.3f}-{m['auroc_ci'][1]:.3f})")
+    print()
+    for name in ("false_claims_flagged", "true_claims_flagged", "flags_that_are_right"):
+        print(f"{name.replace('_', ' '):32}{r[name]['value']:.0%} ({r[name]['ci'][0]:.0%}-{r[name]['ci'][1]:.0%})")
+    print(f"\nEverything else is in {config.RESULTS_DIR / 'real_outputs.json'}")
 
 
 def adversarial(args) -> None:
@@ -103,8 +126,13 @@ def main() -> None:
     p.set_defaults(run=evaluate)
 
     commands.add_parser("calibrate", help="refit the fusion weights on the dev split").set_defaults(run=calibrate)
-    commands.add_parser("download-data", help="download the 250 COCO photos of the benchmark (41 MB)").set_defaults(run=download_data)
-    commands.add_parser("record", help="rerun all models on the benchmark photos").set_defaults(run=record)
+    commands.add_parser("download-data", help="download the COCO and Open Images photos").set_defaults(run=download_data)
+    commands.add_parser("record", help="rerun all models on all photos").set_defaults(run=record)
+
+    p = commands.add_parser("label", help="mark the claims of a real model true or false, in the browser")
+    p.add_argument("--port", type=int, default=8001)
+    p.set_defaults(run=label)
+    commands.add_parser("evaluate-real", help="score VisionGuard on the claims labelled so far").set_defaults(run=evaluate_real)
 
     p = commands.add_parser("adversarial", help="generate false variants of a claim")
     p.add_argument("--text", required=True)

@@ -151,7 +151,7 @@ python run.py evaluate       # rebuilds results/test.json from the recorded outp
 To start from the models instead:
 
 ```bash
-python run.py download-data  # 250 photos, 41 MB
+python run.py download-data  # 250 COCO photos and 100 from Open Images, 68 MB
 python run.py record         # run every model on every photo
 python run.py calibrate      # fit the fusion weights on dev
 python run.py evaluate
