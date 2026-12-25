@@ -1,6 +1,3 @@
-"""
-VisionGuard: Claim-Aware Multi-Evidence Detection of Hallucinations in Vision-Language Models.
-Combines CAM-V framework with HQM benchmark quality evaluation (arXiv:2406.17115v3).
-"""
+"""VisionGuard: claim-level hallucination detection for vision-language model outputs."""
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"

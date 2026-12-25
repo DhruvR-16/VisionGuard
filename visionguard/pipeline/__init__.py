@@ -1,3 +1,1 @@
-"""
-VisionGuard CAM-V Pipeline Package.
-"""
+"""Claim extraction, evidence gathering, fusion and verdicts."""

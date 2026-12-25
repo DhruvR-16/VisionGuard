@@ -1,137 +1,55 @@
 """
-Adversarial Hallucination Generation Engine for VisionGuard.
-Systematically generates 7 types of controlled adversarial hallucination perturbations:
-1. Object Swap
-2. Attribute Swap
-3. Count Perturbation
-4. Relation Swap
-5. Negation Inversion
-6. Entity Swap
-7. OCR Text Perturbation
+Turn a claim into minimally different false ones, for probing the detector by hand.
+
+The label is only as good as the input: if the original claim is true, each variant
+should be false. Swaps pick visually distinct replacements, but nothing checks them
+against the image, so the benchmark builds its false claims from COCO annotations instead.
 """
 
-import re
 import random
-from typing import List, Dict, Any
-from visionguard.schemas import AdversarialClaim, Verdict
+from typing import Dict, List
+
+from visionguard.pipeline.claim_extractor import COLORS, NUMBER_WORDS, ClaimExtractor, plural, with_article
+from visionguard.schemas import AtomicClaim, ClaimType, Polarity
+
+SWAPS = {
+    "person": ["elephant", "traffic light"], "man": ["elephant", "giraffe"], "woman": ["elephant", "giraffe"],
+    "dog": ["giraffe", "sheep"], "cat": ["cow", "zebra"], "horse": ["bicycle", "elephant"], "car": ["boat", "airplane"],
+    "bus": ["boat", "airplane"], "bicycle": ["horse", "boat"], "umbrella": ["kite", "surfboard"], "chair": ["toilet", "bench"],
+}
+DEFAULT_SWAPS = ["elephant", "fire hydrant", "surfboard"]
+OPPOSITE = {"left of": "right of", "right of": "left of", "above": "below", "below": "above", "under": "on", "on": "under"}
+OTHER_ACTIONS = {"riding": "carrying", "holding": "kicking", "wearing": "holding"}
+OTHER_TEXT = ["CLOSED", "BAKERY", "EXIT"]
 
 
-class AdversarialHallucinationGenerator:
-    """
-    Generates controlled adversarial hallucination testbeds from verified claims.
-    """
+def _relation_text(c: AtomicClaim, predicate: str) -> str:
+    phrase = f"to the {predicate}" if predicate in ("left of", "right of") else predicate
+    return f"The {c.subject} is {phrase} the {c.target}."
 
-    def __init__(self, seed: int = 42):
-        random.seed(seed)
-        self.object_swaps = {
-            "bicycle": ["horse", "motorcycle", "boat"],
-            "bike": ["skateboard", "scooter", "horse"],
-            "car": ["helicopter", "submarine", "train"],
-            "dog": ["lion", "wolf", "bear"],
-            "cat": ["rabbit", "hamster", "tiger"],
-            "shirt": ["sweater", "armor", "robe"],
-            "umbrella": ["flag", "sword", "shield"]
-        }
-        self.color_swaps = {
-            "red": ["blue", "neon green", "purple"],
-            "blue": ["bright yellow", "crimson", "orange"],
-            "green": ["magenta", "gold", "black"],
-            "brown": ["cyan", "silver", "white"],
-            "white": ["pitch black", "violet", "emerald"]
-        }
-        self.entity_swaps = {
-            "boy": ["elderly woman", "astronaut", "firefighter"],
-            "girl": ["policeman", "robot", "wizard"],
-            "man": ["toddler", "scuba diver", "chef"],
-            "woman": ["mechanic", "sailor", "pilot"],
-            "person": ["alien", "mannequin", "statue"]
-        }
-        self.relation_swaps = {
-            "riding": ["standing on top of", "hiding under", "chasing"],
-            "wearing": ["holding in hand", "sitting on", "painting"],
-            "sitting": ["flying above", "hanging from", "dancing on"],
-            "near": ["far away from", "buried inside", "orbiting"]
-        }
 
-    def generate_adversarial_suite(self, base_claims: List[str]) -> List[AdversarialClaim]:
-        """
-        Generates paired adversarial test cases across all 7 perturbation operators.
-        """
-        adversarial_cases: List[AdversarialClaim] = []
+def perturb(text: str, seed: int = 0) -> List[Dict[str, str]]:
+    """One variant per applicable operator and claim, as {operator, original, perturbed}."""
+    rng, out = random.Random(seed), []
 
-        for claim in base_claims:
-            lower = claim.lower()
+    def add(operator: str, claim: AtomicClaim, perturbed: str) -> None:
+        out.append({"operator": operator, "original": claim.text, "perturbed": perturbed})
 
-            # 1. Object Swap
-            for orig_obj, swaps in self.object_swaps.items():
-                if re.search(r'\b' + orig_obj + r'\b', lower):
-                    swap_target = random.choice(swaps)
-                    pert = re.sub(r'\b' + orig_obj + r'\b', swap_target, claim, flags=re.IGNORECASE)
-                    adversarial_cases.append(AdversarialClaim(
-                        original_claim=claim,
-                        perturbed_claim=pert,
-                        perturbation_type="object_swap",
-                        ground_truth=Verdict.CONTRADICTED
-                    ))
-                    break
-
-            # 2. Attribute / Color Swap
-            for orig_col, swaps in self.color_swaps.items():
-                if re.search(r'\b' + orig_col + r'\b', lower):
-                    swap_target = random.choice(swaps)
-                    pert = re.sub(r'\b' + orig_col + r'\b', swap_target, claim, flags=re.IGNORECASE)
-                    adversarial_cases.append(AdversarialClaim(
-                        original_claim=claim,
-                        perturbed_claim=pert,
-                        perturbation_type="attribute_swap",
-                        ground_truth=Verdict.CONTRADICTED
-                    ))
-                    break
-
-            # 3. Entity Swap
-            for orig_ent, swaps in self.entity_swaps.items():
-                if re.search(r'\b' + orig_ent + r'\b', lower):
-                    swap_target = random.choice(swaps)
-                    pert = re.sub(r'\b' + orig_ent + r'\b', swap_target, claim, flags=re.IGNORECASE)
-                    adversarial_cases.append(AdversarialClaim(
-                        original_claim=claim,
-                        perturbed_claim=pert,
-                        perturbation_type="entity_swap",
-                        ground_truth=Verdict.CONTRADICTED
-                    ))
-                    break
-
-            # 4. Relation Swap
-            for orig_rel, swaps in self.relation_swaps.items():
-                if re.search(r'\b' + orig_rel + r'\b', lower):
-                    swap_target = random.choice(swaps)
-                    pert = re.sub(r'\b' + orig_rel + r'\b', swap_target, claim, flags=re.IGNORECASE)
-                    adversarial_cases.append(AdversarialClaim(
-                        original_claim=claim,
-                        perturbed_claim=pert,
-                        perturbation_type="relation_swap",
-                        ground_truth=Verdict.CONTRADICTED
-                    ))
-                    break
-
-            # 5. Count Perturbation
-            if re.search(r'\b(a|an|one)\b', lower):
-                pert = re.sub(r'\b(a|an|one)\b', 'three', claim, count=1, flags=re.IGNORECASE)
-                adversarial_cases.append(AdversarialClaim(
-                    original_claim=claim,
-                    perturbed_claim=pert,
-                    perturbation_type="count_perturbation",
-                    ground_truth=Verdict.CONTRADICTED
-                ))
-
-            # 6. Negation Inversion
-            if " is " in claim:
-                pert = claim.replace(" is ", " is not ")
-                adversarial_cases.append(AdversarialClaim(
-                    original_claim=claim,
-                    perturbed_claim=pert,
-                    perturbation_type="negation_inversion",
-                    ground_truth=Verdict.CONTRADICTED
-                ))
-
-        return adversarial_cases
+    for c in ClaimExtractor().extract_claims(text):
+        if c.polarity == Polarity.NEGATIVE:
+            continue
+        if c.type == ClaimType.OBJECT_EXISTENCE:
+            add("object_swap", c, f"There is {with_article(rng.choice(SWAPS.get(c.subject, DEFAULT_SWAPS)))}.")
+            add("negation", c, f"There is no {c.subject}.")
+        elif c.type == ClaimType.OBJECT_COUNT:
+            wrong = c.count + 2
+            add("count_change", c, f"There are {NUMBER_WORDS.get(wrong, wrong)} {plural(c.subject)}.")
+        elif c.type == ClaimType.COLOR:
+            add("attribute_swap", c, f"The {c.subject} is {rng.choice(sorted(COLORS - {c.attribute}))}.")
+        elif c.type == ClaimType.SPATIAL_RELATION and c.predicate in OPPOSITE:
+            add("relation_inversion", c, _relation_text(c, OPPOSITE[c.predicate]))
+        elif c.type == ClaimType.INTERACTION and c.predicate in OTHER_ACTIONS and c.target:
+            add("action_swap", c, f"The {c.subject} is {OTHER_ACTIONS[c.predicate]} the {c.target}.")
+        elif c.type == ClaimType.OCR_TEXT:
+            add("text_swap", c, f'The {c.subject} says "{rng.choice([t for t in OTHER_TEXT if t.lower() != c.attribute.lower()])}".')
+    return out

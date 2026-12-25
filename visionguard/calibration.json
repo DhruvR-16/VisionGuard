@@ -1,0 +1,51 @@
+{
+  "fitted_on": "positive claims of the dev split, L2 logistic regression (C=1)",
+  "types": {
+    "color": {
+      "n": 38,
+      "bias": 0.1356,
+      "weights": {
+        "region_clip": 1.1021,
+        "vqa": 2.1736
+      }
+    },
+    "interaction": {
+      "n": 29,
+      "bias": 0.2116,
+      "weights": {
+        "geometry": 0.0,
+        "vqa": 2.1603
+      }
+    },
+    "object_count": {
+      "n": 98,
+      "bias": -0.0656,
+      "weights": {
+        "counting": 0.8274,
+        "vqa": 1.2156
+      }
+    },
+    "object_existence": {
+      "n": 200,
+      "bias": -0.0644,
+      "weights": {
+        "detector": 1.6853,
+        "vqa": 2.5215
+      }
+    },
+    "spatial_relation": {
+      "n": 48,
+      "bias": -0.1018,
+      "weights": {
+        "geometry": 2.7415,
+        "vqa": 0.0
+      }
+    }
+  },
+  "pooled": {
+    "n": 413,
+    "bias": -0.0398,
+    "specialist": 1.6713,
+    "vqa": 2.0468
+  }
+}

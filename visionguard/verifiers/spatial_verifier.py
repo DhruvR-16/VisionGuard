@@ -1,240 +1,89 @@
 """
-Geometric Spatial Calculus Verifier for VisionGuard.
-Calculates 2D bounding box geometry, IoU, center distances, horizontal/vertical overlap ratios,
-and directional spatial relation validity between detected entities.
+Geometry on detected boxes, for spatial relations, size comparisons and the contact
+that any interaction requires. Coordinates are normalised with y pointing down.
 """
 
-import math
-from typing import Dict, Any, Optional, List, Tuple
+from math import exp, sqrt
+from typing import List, Optional
+
+from visionguard.pipeline.image_context import ImageContext
 from visionguard.schemas import AtomicClaim, Evidence
+from visionguard.verifiers.object_verifier import PRESENT
+
+SOURCE = "geometry"
 
 
-class SpatialVerifier:
+def _sigmoid(x: float) -> float:
+    return 1 / (1 + exp(-max(-50.0, min(50.0, x))))
+
+
+def _area(b: List[float]) -> float:
+    return max(1e-6, (b[2] - b[0]) * (b[3] - b[1]))
+
+
+def _gap(a: List[float], b: List[float]) -> float:
+    """Distance between box edges relative to object size; 0 if they touch or overlap."""
+    dx, dy = max(0.0, a[0] - b[2], b[0] - a[2]), max(0.0, a[1] - b[3], b[1] - a[3])
+    return sqrt(dx * dx + dy * dy) / sqrt((_area(a) + _area(b)) / 2)
+
+
+def relation_probability(relation: str, a: List[float], b: List[float]) -> Optional[float]:
+    """P(a is `relation` b) from two boxes, or None if boxes cannot tell."""
+    dx = ((a[0] + a[2]) - (b[0] + b[2])) / 2
+    dy = ((a[1] + a[3]) - (b[1] + b[3])) / 2
+    mean_w = (a[2] - a[0] + b[2] - b[0]) / 2
+    mean_h = (a[3] - a[1] + b[3] - b[1]) / 2
+    overlap_x = max(0.0, min(a[2], b[2]) - max(a[0], b[0]))
+    overlap_y = max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+
+    if relation == "left of":
+        return _sigmoid(-6 * dx / mean_w)
+    if relation == "right of":
+        return _sigmoid(6 * dx / mean_w)
+    if relation == "above":
+        return _sigmoid(-6 * dy / mean_h)
+    if relation in ("below", "under"):
+        return _sigmoid(6 * dy / mean_h)
+    if relation == "next to":
+        return _sigmoid(4 * (0.8 - _gap(a, b)))
+    if relation == "on":       # must share horizontal extent and reach down to the target without starting below it
+        aligned = overlap_x / max(1e-6, min(a[2] - a[0], b[2] - b[0]))
+        return _sigmoid(10 * (aligned - 0.3)) * _sigmoid(10 * (0.35 - _gap(a, b))) * _sigmoid(-6 * (a[1] - b[1] - 0.6 * (b[3] - b[1])) / mean_h)
+    if relation == "in":
+        return _sigmoid(8 * (overlap_x * overlap_y / _area(a) - 0.6))
+    return None                # "behind" / "in front of" need depth, which 2D boxes do not have
+
+
+def verify_geometry(claim: AtomicClaim, ctx: ImageContext) -> Evidence:
+    a, b = ctx.detect(claim.subject)[:1], ctx.detect(claim.target)[:1] if claim.target else []
+    if not a or not b:
+        return Evidence(source=SOURCE, detections=a + b, reasoning=f"Abstained: could not localise both '{claim.subject}' and '{claim.target}'.")
+    a, b = a[0], b[0]
+
+    if claim.predicate in ("larger", "bigger", "smaller"):
+        log_ratio = _area(a.box) / _area(b.box)
+        p = _sigmoid(4 * (log_ratio - 1)) if claim.predicate != "smaller" else _sigmoid(4 * (1 / log_ratio - 1))
+    else:
+        p = relation_probability(claim.predicate, a.box, b.box)
+    if p is None:
+        return Evidence(source=SOURCE, detections=[a, b], reasoning=f"Abstained: 2D boxes cannot decide '{claim.predicate}'.")
+
+    trust = sqrt(min(a.confidence, b.confidence))       # no better than the weaker box
+    return Evidence(source=SOURCE, support=trust * p, contradiction=trust * (1 - p), detections=[a, b],
+                    reasoning=f"Box geometry gives P('{claim.predicate}') = {p:.2f}, trusted at {trust:.2f}.", details={"p": round(p, 4)})
+
+
+def verify_contact(claim: AtomicClaim, ctx: ImageContext) -> Evidence:
     """
-    Spatial Verifier performing coordinate calculus on bounding boxes.
+    Touching boxes are necessary for riding, holding or wearing but never sufficient:
+    this can contradict an interaction, and says next to nothing in its favour.
     """
-
-    def __init__(self, use_mock: bool = False):
-        self.use_mock = use_mock
-
-    def verify(
-        self,
-        claim: AtomicClaim,
-        image_path: Optional[str] = None,
-        visual_features: Optional[Dict[str, Any]] = None
-    ) -> Evidence:
-        claim_text = claim.text.lower()
-
-        if visual_features is None:
-            return Evidence(
-                source="spatial_geometry_verifier",
-                result="No visual context provided",
-                support_score=0.0,
-                contradiction_score=0.0,
-                uncertainty_score=1.0,
-                confidence=0.0,
-                cot_reasoning="No visual features provided for spatial verification.",
-                details={"status": "ungrounded"}
-            )
-
-        subj_name = claim.linguistic_structure.subject.lower() if claim.linguistic_structure else "subject"
-        obj_name = claim.linguistic_structure.target_object.lower() if (claim.linguistic_structure and claim.linguistic_structure.target_object) else "target"
-
-        bbox1 = self._find_bbox(subj_name, visual_features)
-        bbox2 = self._find_bbox(obj_name, visual_features)
-
-        # Infer spatial relation term from text
-        relation = self._extract_relation(claim_text)
-
-        # If both bounding boxes are available, compute real geometric calculus
-        if bbox1 and bbox2:
-            calc_result = self._compute_geometric_relation(bbox1, bbox2, relation)
-            support_s = calc_result["support_score"]
-            contradict_s = calc_result["contradiction_score"]
-            uncertainty_s = calc_result["uncertainty_score"]
-            rationale = calc_result["rationale"]
-        elif bbox1 or bbox2:
-            # Only one entity localized: Partial spatial evidence
-            support_s = 0.50
-            contradict_s = 0.20
-            uncertainty_s = 0.50
-            rationale = f"Only one entity localized ({'subj' if bbox1 else 'target'}); spatial relation '{relation}' is partially verifiable."
-        else:
-            # Fallback to visual feature relation dictionary if present
-            rel_dict = visual_features.get("relations", {})
-            if any(k in claim_text for k in rel_dict):
-                matched = next(k for k in rel_dict if k in claim_text)
-                val = float(rel_dict[matched])
-                support_s = val
-                contradict_s = round(1.0 - val, 3)
-                uncertainty_s = 0.15
-                rationale = f"Spatial alignment score from relation feature map: {val:.2f}."
-            else:
-                support_s = 0.40
-                contradict_s = 0.20
-                uncertainty_s = 0.60
-                rationale = f"Entities not localized in 2D space; relation '{relation}' has high geometric uncertainty."
-
-        cot = (
-            f"Step 1: Subject '{subj_name}' bbox={bbox1}, Target '{obj_name}' bbox={bbox2}. "
-            f"Step 2: Relation '{relation}'. "
-            f"Step 3: Geometry calculus: {rationale} "
-            f"Step 4: Directional evidence -> Support={support_s:.2f}, Contradict={contradict_s:.2f}, Uncertainty={uncertainty_s:.2f}."
-        )
-
-        return Evidence(
-            source="spatial_geometry_verifier",
-            result=f"Spatial relation '{relation}': {rationale}",
-            support_score=round(support_s, 3),
-            contradiction_score=round(contradict_s, 3),
-            uncertainty_score=round(uncertainty_s, 3),
-            confidence=round(support_s, 3),
-            score=round(support_s, 3),
-            bounding_box=bbox1 or bbox2,
-            cot_reasoning=cot,
-            details={
-                "relation": relation,
-                "bbox_subject": bbox1,
-                "bbox_target": bbox2,
-                "geometry_rationale": rationale
-            }
-        )
-
-    def _compute_geometric_relation(self, b1: List[float], b2: List[float], relation: str) -> Dict[str, Any]:
-        """
-        Executes coordinate geometry calculus between b1 [x1, y1, x2, y2] and b2 [x1, y1, x2, y2].
-        """
-        # Center coordinates
-        c1_x, c1_y = (b1[0] + b1[2]) / 2.0, (b1[1] + b1[3]) / 2.0
-        c2_x, c2_y = (b2[0] + b2[2]) / 2.0, (b2[1] + b2[3]) / 2.0
-
-        w1, h1 = max(0.01, b1[2] - b1[0]), max(0.01, b1[3] - b1[1])
-        w2, h2 = max(0.01, b2[2] - b2[0]), max(0.01, b2[3] - b2[1])
-
-        # Overlaps
-        inter_x = max(0.0, min(b1[2], b2[2]) - max(b1[0], b2[0]))
-        inter_y = max(0.0, min(b1[3], b2[3]) - max(b1[1], b2[1]))
-        h_overlap_ratio = inter_x / min(w1, w2)
-        v_overlap_ratio = inter_y / min(h1, h2)
-
-        # Euclidean center distance
-        dist = math.sqrt((c1_x - c2_x) ** 2 + (c1_y - c2_y) ** 2)
-
-        if relation in ["above", "on top of"]:
-            # Subject center y must be above (smaller y) target center y
-            is_above = (c1_y < c2_y)
-            if is_above and h_overlap_ratio > 0.15:
-                return {
-                    "support_score": 0.92,
-                    "contradiction_score": 0.05,
-                    "uncertainty_score": 0.10,
-                    "rationale": f"Subject center y ({c1_y:.2f}) is above target ({c2_y:.2f}) with horizontal overlap {h_overlap_ratio:.1%}."
-                }
-            elif not is_above:
-                return {
-                    "support_score": 0.10,
-                    "contradiction_score": 0.88,
-                    "uncertainty_score": 0.10,
-                    "rationale": f"Contradiction: Subject center y ({c1_y:.2f}) is below target ({c2_y:.2f})."
-                }
-            else:
-                return {
-                    "support_score": 0.45,
-                    "contradiction_score": 0.35,
-                    "uncertainty_score": 0.40,
-                    "rationale": f"Subject is vertically above but lacks horizontal alignment (overlap={h_overlap_ratio:.1%})."
-                }
-
-        elif relation in ["below", "under"]:
-            is_below = (c1_y > c2_y)
-            if is_below and h_overlap_ratio > 0.15:
-                return {
-                    "support_score": 0.92,
-                    "contradiction_score": 0.05,
-                    "uncertainty_score": 0.10,
-                    "rationale": f"Subject center y ({c1_y:.2f}) is below target ({c2_y:.2f}) with horizontal overlap {h_overlap_ratio:.1%}."
-                }
-            elif not is_below:
-                return {
-                    "support_score": 0.10,
-                    "contradiction_score": 0.88,
-                    "uncertainty_score": 0.10,
-                    "rationale": f"Contradiction: Subject center y ({c1_y:.2f}) is above target ({c2_y:.2f})."
-                }
-            else:
-                return {
-                    "support_score": 0.45,
-                    "contradiction_score": 0.35,
-                    "uncertainty_score": 0.40,
-                    "rationale": f"Subject is vertically below but lacks horizontal alignment (overlap={h_overlap_ratio:.1%})."
-                }
-
-        elif relation in ["beside", "near", "next to"]:
-            if dist < 0.45:
-                return {
-                    "support_score": round(max(0.70, 1.0 - dist), 3),
-                    "contradiction_score": 0.08,
-                    "uncertainty_score": 0.15,
-                    "rationale": f"Entities are adjacent with normalized distance {dist:.2f} (< 0.45 threshold)."
-                }
-            else:
-                return {
-                    "support_score": 0.15,
-                    "contradiction_score": 0.75,
-                    "uncertainty_score": 0.20,
-                    "rationale": f"Contradiction: Normalized distance {dist:.2f} exceeds adjacency threshold 0.45."
-                }
-
-        elif relation in ["inside", "in"]:
-            inter_area = inter_x * inter_y
-            area1 = w1 * h1
-            containment = inter_area / area1 if area1 > 0 else 0.0
-            if containment > 0.65:
-                return {
-                    "support_score": 0.90,
-                    "contradiction_score": 0.05,
-                    "uncertainty_score": 0.10,
-                    "rationale": f"Subject is contained inside target region with containment ratio {containment:.1%}."
-                }
-            else:
-                return {
-                    "support_score": 0.20,
-                    "contradiction_score": 0.70,
-                    "uncertainty_score": 0.20,
-                    "rationale": f"Low containment ratio {containment:.1%} (< 65% threshold)."
-                }
-
-        elif relation in ["behind", "in front of"]:
-            # 2D projection does not prove 3D monocular depth
-            return {
-                "support_score": 0.35,
-                "contradiction_score": 0.20,
-                "uncertainty_score": 0.65,
-                "rationale": "Depth relation (behind/in front) cannot be reliably proven by 2D bounding boxes alone without 3D depth estimation."
-            }
-
-        else:
-            return {
-                "support_score": 0.60,
-                "contradiction_score": 0.20,
-                "uncertainty_score": 0.30,
-                "rationale": f"General spatial proximity evaluated (dist={dist:.2f})."
-            }
-
-    def _find_bbox(self, entity: str, visual_features: Dict[str, Any]) -> Optional[List[float]]:
-        if not visual_features:
-            return None
-        obj_details = visual_features.get("object_details", {})
-        if entity in obj_details:
-            return obj_details[entity].get("bbox")
-        for k, v in obj_details.items():
-            if entity in k or k in entity:
-                return v.get("bbox")
-        boxes = visual_features.get("bounding_boxes", [])
-        return boxes[0] if boxes else None
-
-    def _extract_relation(self, text: str) -> str:
-        for rel in ["on top of", "above", "below", "under", "inside", "beside", "next to", "near", "behind", "in front of", "left of", "right of"]:
-            if rel in text:
-                return rel
-        return "spatial_proximity"
+    subjects = [d for d in ctx.detect(claim.subject) if d.confidence >= PRESENT / 2]
+    targets = [d for d in ctx.detect(claim.target) if d.confidence >= PRESENT / 2] if claim.target else []
+    if not subjects or not targets:
+        return Evidence(source=SOURCE, detections=(subjects + targets)[:2], reasoning="Abstained: participants not localised.")
+    gap, a, b = min(((_gap(s.box, t.box), s, t) for s in subjects for t in targets), key=lambda x: x[0])
+    apart = _sigmoid(8 * (gap - 0.4))
+    trust = sqrt(min(a.confidence, b.confidence))
+    return Evidence(source=SOURCE, support=0.2 * trust * (1 - apart), contradiction=0.9 * trust * apart, detections=[a, b],
+                    reasoning=f"Closest '{claim.subject}' and '{claim.target}' are {gap:.2f} object-widths apart.", details={"gap": round(gap, 4)})
